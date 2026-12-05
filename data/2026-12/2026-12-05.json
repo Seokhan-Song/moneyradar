@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-05",
+  "weekday": "토",
+  "mood": "closed",
+  "closedNote": "주말 휴장",
+  "headline": "'오픈AI 매출 정체' 충격이 한·미·일 AI주를 동시에 덮친 금요일…코스피 -5%, 엔비디아 -7.8%. 다음 주 FOMC·CPI·브로드컴 실적이 반등이냐 추가 조정이냐를 가를 분수령",
+  "us_market": "미국 증시는 12월 4일(금) 다우 -0.77%(50,760.79), S&P500 -1.47%(7,297.07), 나스닥 -2.37%(24,186.78)로 일제히 하락 마감했다. 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷해 내부 목표보다 20% 가까이 낮다는 월스트리트저널 보도가 'AI에 쏟은 돈이 제대로 돌아올까'라는 의심을 되살렸다. 오픈AI에 칩·서버를 파는 엔비디아(-7.8%), 브로드컴(-7.8%), AMD(-8.0%)가 급락했고, 엔비디아는 분기 보고서(10-Q) 제출이 늦어질 수 있다는 보도까지 겹쳐 평소 1.7배의 거래량이 터졌다. 마이크로소프트(-3.7%)도 밀리며 S&P500 기술 업종은 하루 3.8% 떨어졌고, 반대로 일라이릴리 등 헬스케어주는 1.6% 올라 '안전한 곳'으로 돈이 옮겨가는 모습이었다. 공포지수(VIX)는 21.8로 뛰었다. 일본 닛케이225도 같은 날 2.7% 안팎 급락해 약 일주일 만에 6만 선 아래(59,900선)로 내려갔고, 오픈AI에 대규모 투자한 소프트뱅크그룹이 크게 흔들렸다.",
+  "kr_market": "오늘(5일)은 토요일이라 국내 증시는 쉰다. 직전 거래일인 4일(금) 코스피는 장 초반 5,682선까지 오르며 7거래일 연속 상승을 노렸지만, 오전에 오픈AI 보도가 나오자 급반전해 5.01% 떨어진 5,241.55로 마감했다(장중 고점 대비 약 8% 하락). 코스닥은 더 크게 빠져 5.92% 내린 711.39를 기록했다. 오후 2시대에 코스닥(14:13)과 코스피(14:43)에 차례로 매도 사이드카가 발동됐고, 외국인은 오전 순매수에서 오후 대규모 순매도(약 1조 원 안팎, 집계 매체별 차이)로 돌아섰다. 삼성전자(-6.1%)·SK하이닉스(-6.3%)·삼성전기(-9.0%) 등 AI 반도체·부품주가 직격탄을 맞았고, 코스닥에서는 최근 급등했던 로봇주(레인보우로보틱스 -14%)와 2차전지주가 함께 무너졌다. 시가총액 상위 종목 가운데 오른 것은 삼성바이오로직스 정도였다. 금요일 밤 미국 반도체주가 추가로 급락한 만큼, 다음 주 월요일(7일) 장 초반에도 반도체 대형주와 외국인 수급이 가장 큰 관심사다.",
+  "macro": "미국 11월 고용보고서에서 비농업 일자리가 6,000개 줄어 시장 예상(약 8만~9만 개 증가)을 크게 밑돌았다. 다만 실업률은 4.0%로 오히려 소폭 내려갔는데, 이는 일자리를 찾는 사람 자체가 줄어든 영향이라 '고용이 좋아졌다'고 보긴 어렵다. 경기 둔화 신호에 미 국채 10년물 금리는 전날 5.08% 안팎에서 5.0%대 초반으로 내려왔지만, 시장은 여전히 연준이 다음 주(8~9일) FOMC에서 기준금리를 0.25%p 올릴 것(3.75~4.00% → 4.00~4.25%)으로 보고 있고, 0.5%p 인상 기대만 거의 사라졌다. 원/달러 환율은 4일 주간거래에서 장중 1,314.5원까지 내려가 2년 3개월 만의 저점을 찍었으나, 외국인 주식 매도로 1.4원 오른 1,322.7원에 마감했다. 국제유가(WTI)는 미국 고용 부진과 재고 증가로 공급 과잉 우려가 커지며 1.5% 안팎 내려 배럴당 83달러대에 머물렀다.",
+  "top_news": [
+    {
+      "title": "WSJ \"오픈AI 매출 성장 멈춰…4분기 목표 20% 미달\"…한·미·일 AI주 동반 급락",
+      "impact": "오픈AI는 앞으로 수년간 약 7,500억 달러어치의 컴퓨팅(서버·칩)을 쓰겠다고 약속한 'AI 최대 고객'이다. 이 회사의 매출이 정체됐다는 건 엔비디아·브로드컴·오라클, 그리고 메모리를 공급하는 삼성전자·SK하이닉스의 미래 주문이 줄어들 수 있다는 뜻으로 읽혔다. 하루 만에 코스피 -5%, 나스닥 -2.4%, 닛케이 -2.7%가 나온 이유다. 다만 보도 하나로 AI 수요 전체가 꺾였다고 단정하기는 이르고, 다음 주 브로드컴 실적이 첫 검증 무대가 된다."
+    },
+    {
+      "title": "엔비디아 7.8% 급락…AI 우려에 '분기 보고서 제출 지연' 보도까지",
+      "impact": "엔비디아는 S&P500 하루 하락폭(약 109포인트) 가운데 약 33포인트를 혼자 끌어내렸다. 회사가 미 증권거래위원회(SEC)에 내야 하는 분기 보고서(10-Q)가 늦어질 수 있다는 보도가 불안을 키웠는데, 규정상 짧은 연장 신청이 가능하고 지연이 곧 회계 문제를 뜻하는 것은 아니라는 시각도 있다. 지수에서 차지하는 비중이 워낙 큰 종목이라, 제출 여부와 설명이 나올 때까지 시장 전체의 변동성 요인으로 남을 수 있다."
+    },
+    {
+      "title": "미국 11월 일자리 6천 개 감소…그래도 다음 주 금리 인상 전망은 유지",
+      "impact": "일자리가 줄었다는 건 경기가 식고 있다는 신호지만, 물가가 아직 목표보다 높아 연준이 다음 주 0.25%p 인상을 그대로 밀어붙일 가능성이 크다. '경기는 둔화되는데 금리는 오르는' 조합은 주식시장에 부담이다. 대신 2027년 추가 인상 횟수 기대가 3번에서 2번으로 줄어든 점은 숨통을 틔워주는 요소다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "연환산 매출(ARR)",
+      "desc": "한 달(또는 한 분기) 매출이 1년 내내 이어진다고 가정하고 12배(또는 4배) 해서 계산한 매출이다. 구독형 회사의 성장 속도를 볼 때 자주 쓴다. 오픈AI의 연환산 매출이 두 달째 약 500억 달러에 머물렀다는 건 '성장이 멈췄다'는 의미로 받아들여졌다."
+    },
+    {
+      "term": "사이드카(Sidecar)",
+      "desc": "선물 가격이 급하게 움직일 때 컴퓨터 자동매매(프로그램 매매)의 주문을 5분간 멈추게 하는 제도다. 오토바이 옆에 붙은 보조 좌석처럼 시장 옆에서 속도를 늦춰주는 장치라는 뜻이다. 거래 전체를 멈추는 '서킷브레이커'보다는 한 단계 약한 브레이크다."
+    },
+    {
+      "term": "10-Q(분기 보고서)",
+      "desc": "미국 상장사가 3개월마다 증권거래위원회(SEC)에 제출해야 하는 공식 재무 보고서다. 실적 발표보다 더 자세한 숫자와 위험 요인이 담긴다. 제때 내지 못하면 투자자들은 '혹시 숨기는 게 있나' 의심하기 쉬워 주가가 흔들릴 수 있다."
+    },
+    {
+      "term": "비농업 고용(NFP)",
+      "desc": "미국에서 한 달 동안 농업을 뺀 분야에서 일자리가 몇 개 늘거나 줄었는지 보여주는 지표로, 매달 첫째 금요일 무렵 발표된다. 미국 경기와 연준의 금리 결정을 가늠하는 가장 중요한 지표 중 하나라 '고용보고서 날'엔 시장이 크게 출렁이곤 한다."
+    },
+    {
+      "term": "경제활동참가율과 실업률의 함정",
+      "desc": "실업률은 '일자리를 찾고 있는데 못 구한 사람'의 비율이다. 그래서 구직을 아예 포기한 사람이 늘면 일자리가 줄어도 실업률이 내려갈 수 있다. 11월 미국 실업률이 4.0%로 낮아졌지만 마냥 좋은 소식이 아닌 이유다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "item": "오늘(토)·내일(일) 한국·미국 증시 모두 주말 휴장"
+    },
+    {
+      "item": "7일(월) 코스피 개장 — 금요일 밤 미국 반도체주 급락이 얼마나 더 반영될지, 외국인이 매도를 이어갈지 주목"
+    },
+    {
+      "item": "7일(월) 일본 3분기 GDP 수정치, 8일(화) 중국 11월 수출입 지표 발표"
+    },
+    {
+      "time": "04:00",
+      "item": "10일(목) 한국시간 새벽 — 미 FOMC 기준금리 결정(0.25%p 인상 전망), 30분 뒤 워시 연준 의장 기자회견"
+    },
+    {
+      "item": "10일(목) 한국시간 아침 — 브로드컴 4분기 실적 발표(미국 9일 장 마감 후). 오픈AI 보도 이후 AI 수요를 확인할 첫 대형 실적"
+    },
+    {
+      "item": "10일(목) 밤 — 미국 11월 소비자물가지수(CPI) 발표(예상 전년 대비 3.7%)"
+    },
+    {
+      "item": "11일(금) 미국 정부 예산(셧다운) 시한"
+    }
+  ],
+  "sources": [
+    {
+      "t": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off (Motley Fool)",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+    },
+    {
+      "t": "Stock Market Close December 4, 2026 (Portfolio Terminal)",
+      "u": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+    },
+    {
+      "t": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble (Yahoo Finance)",
+      "u": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+    },
+    {
+      "t": "Stock Market Today, December 4, 2026: OpenAI Slowdown Hits Tech as Jobs Report Lowers Yields",
+      "u": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+    },
+    {
+      "t": "Fed seen sticking to rate hike next week (Reuters via Investing.com)",
+      "u": "https://www.investing.com/news/economy-news/fed-seen-sticking-to-rate-hike-next-week-5067579"
+    },
+    {
+      "t": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓ (뉴스핌)",
+      "u": "https://www.newspim.com/news/view/20261204000949"
+    },
+    {
+      "t": "[e마켓클로징] 오픈AI 쇼크에 코스피 5% 급락···5241 마감 (시사저널e)",
+      "u": "https://www.sisajournal-e.com/news/articleView.html?idxno=425568"
+    },
+    {
+      "t": "[마감시황]코스피 5,241.55로 5.01% 급락 마감 (서울신문)",
+      "u": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201"
+    },
+    {
+      "t": "달러·원 환율, 장중 1310원대서 반등…1322.7원 마감 (뉴스1)",
+      "u": "https://www.news1.kr/finance/market-exr/6376625"
+    },
+    {
+      "t": "Japan Stock Market News (Trading Economics)",
+      "u": "https://tradingeconomics.com/japan/stock-market/news/580628"
+    },
+    {
+      "t": "Week in Focus: December 7-11th 2026 (Newsquawk)",
+      "u": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+    },
+    {
+      "t": "Broadcom to Announce Fourth Quarter and Fiscal Year 2026 Financial Results (Broadcom IR)",
+      "u": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+    }
+  ]
+}
