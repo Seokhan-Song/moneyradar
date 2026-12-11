@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-12",
+  "weekday": "토",
+  "mood": "closed",
+  "closedNote": "주말 휴장",
+  "headline": "하루 쉬어 간 뉴욕증시: 국제유가가 6% 가까이 급락하고 반도체주가 반등하며 나스닥 +1.09%, 다우는 -0.31%로 혼조 마감. 다만 세 지수 모두 이번 주 2.5~3%대 하락으로 2주 연속 약세였고, 전날 코스피는 5.36% 폭락(5,064.32)해 월요일 반등 여부가 관심",
+  "us_market": "간밤(11일, 미국 시간) 뉴욕증시는 전날 3% 안팎 급락 뒤 숨을 고르며 엇갈려 마감했다. 나스닥은 1.09% 오른 23,587.96, S&P500은 0.28% 오른 7,066.17이었지만, 다우는 0.31% 내린 48,993.88로 장중 오름폭을 지키지 못했다. 국제유가가 6% 가까이 떨어지자 연료비 부담이 줄어드는 항공주(유나이티드 약 +10%, 아메리칸 약 +7%)가 크게 올랐고 에너지 업종은 4% 넘게 빠졌다. 반도체주는 전날 낙폭을 상당 부분 되찾아 필라델피아 반도체지수가 장중 4% 넘게 올랐고(마감 수치는 확인 불가), 브로드컴 약 +7.3%, 마이크론 약 +6.6%, 엔비디아 약 +1.5%였다. 반면 코어위브(-7.2%) 같은 AI 클라우드 기업은 데이터센터 자금 걱정이 이어지며 약했다. 그래도 한 주 전체로는 다우 약 -3%, S&P500 약 -3.2%, 나스닥 약 -2.5%로 2주 연속 하락했다. 앞서 11일 아시아 증시는 미국 급락 충격에 일제히 떨어져 일본 닛케이225가 약 3.8% 내린 57,564.61, 대만 자취안지수가 약 5.3% 급락했다.",
+  "kr_market": "오늘은 토요일이라 국내 증시는 쉰다. 직전 거래일인 11일(금) 코스피는 286.77포인트(-5.36%) 떨어진 5,064.32로 마감해 5,100선이 무너졌고, 장 초반 매도 사이드카까지 발동됐다. 코스닥도 3.53% 내린 707.88이었다. 외국인이 코스피에서 약 2조 7,000억~3조 1,000억 원(언론사마다 집계 차이)을 팔아 6거래일 연속 순매도했고, 개인이 약 2조 3,500억 원을 사들였다. 삼성전자는 5.89% 내린 17만 5,900원, SK하이닉스는 8.12% 내린 116만 5,000원으로 반도체 대형주가 하락을 이끌었으며, SK하이닉스 자사주 매입이 곧 끝날 수 있다는 전망도 부담이었다. 다음 거래일인 14일(월)에는 간밤 미국 반도체주 반등이 호재가 될 수 있지만, 외국인 매도가 멈출지와 AI 투자 자금 걱정이 다시 커질지가 관건이다.",
+  "macro": "국제유가는 크게 떨어져 미국 서부텍사스산원유(WTI)가 약 77달러로 하루에 약 6% 내려 8월 이후 가장 낮았고, 브렌트유도 약 6% 내린 84달러대였다. 미 하원의 이란 전쟁 관련 표결과 이스라엘 정치 변화로 중동 위험이 줄 수 있다는 기대, 그리고 내년 원유 공급이 넉넉할 것이라는 전망이 겹친 것으로 풀이된다. 유가 하락은 물가 부담을 덜어 주는 소식이라 미 10년물 국채 금리도 전날 약 4.93%에서 약 4.88%로 내려왔다. 하지만 연준은 이번 주 기준금리를 0.25%포인트 올려 4.00~4.25%로 만들었고, 월러 이사는 시장이 1월 추가 인상 가능성을 약 75%로 보고 있다고 언급하는 등 '금리 인상이 더 남았다'는 신호는 여전하다. 원/달러 환율은 11일 주간거래에서 6.5원 오른 1,327.7원으로 마감해 이틀 연속 올랐는데(원화 약세), 달러인덱스가 10일 약 21개월 만의 최고치(105.76)를 찍은 영향이 컸다. 11일 밤에는 유가 급락으로 달러가 105 초반으로 다소 약해졌다.",
+  "top_news": [
+    {
+      "title": "반도체주 하루 만에 반등: 브로드컴 약 +7%, 마이크론 약 +7%, 엔비디아 약 +1.5%",
+      "impact": "전날 AI 데이터센터 자금난 소식으로 4% 넘게 빠졌던 반도체지수가 장중 4% 넘게 되돌리며 나스닥을 1% 넘게 끌어올렸다. 다만 코어위브 같은 AI 클라우드주는 계속 약해 'AI 투자 돈줄' 걱정이 완전히 풀린 것은 아니다. 14일(월) 삼성전자·SK하이닉스 반등의 실마리가 될 수 있고, 17일(미국 시간) 마이크론 실적이 메모리 반도체 경기를 가늠할 다음 시험대다."
+    },
+    {
+      "title": "국제유가 하루 6% 가까이 급락, 약 4개월 만의 최저 수준",
+      "impact": "중동 위험이 누그러질 수 있다는 기대에 WTI가 약 77달러까지 내려왔다. 연료비가 줄어드는 항공주는 7~10%대 급등, 석유 기업이 많은 에너지 업종은 4% 넘게 하락했다. 유가가 내려가면 물가 부담이 줄어 금리 인상 압박도 약해질 수 있어 국채 금리 하락으로 이어졌지만, 중동 상황은 휴전 등이 확정된 것이 아니라 다시 출렁일 수 있다."
+    },
+    {
+      "title": "연준 '금리 더 올릴 수 있다' 신호 지속, 시장은 1월 인상 가능성 약 75% 반영",
+      "impact": "연준이 이번 주 금리를 올린 데 이어 위원들이 추가 인상 가능성을 열어 두면서, 금리에 민감한 기술·성장주에는 부담이 계속된다. 다음 주 미국 생산자물가(PPI)와 소매판매가 예상보다 강하게 나오면 인상 우려가 더 커질 수 있다. 미국 금리가 높게 유지되면 달러가 강해져 원/달러 환율이 오르고 외국인 자금이 한국 증시에서 빠져나가는 압력이 될 수 있다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "사이드카",
+      "desc": "주가가 너무 급하게 움직일 때 컴퓨터가 자동으로 내는 대량 주문(프로그램 매매)을 5분 동안 멈추게 하는 장치다. 코스피200 선물 가격이 5% 이상 움직인 상태가 1분 넘게 이어지면 발동되는데, '잠깐 진정하자'는 일종의 브레이크라고 생각하면 된다."
+    },
+    {
+      "term": "혼조 마감",
+      "desc": "같은 날 여러 지수가 한 방향으로 움직이지 않고 어떤 것은 오르고 어떤 것은 내린 채 끝났다는 뜻이다. 간밤처럼 기술주가 많은 나스닥은 오르고, 전통 대형주 중심의 다우는 내리면 '혼조'라고 부른다."
+    },
+    {
+      "term": "유가와 항공주",
+      "desc": "비행기 운항 비용에서 연료비가 큰 몫을 차지한다. 그래서 유가가 내리면 항공사가 같은 돈을 벌어도 남는 이익이 커질 것으로 기대돼 주가가 오르고, 반대로 석유를 파는 정유·에너지 기업 주가는 내리는 경우가 많다."
+    },
+    {
+      "term": "지정학적 위험(리스크) 프리미엄",
+      "desc": "전쟁·분쟁처럼 나라 사이의 갈등 때문에 공급이 끊길지 모른다는 걱정이 가격에 얹혀 있는 웃돈이다. 중동 긴장이 줄어들 것 같으면 이 웃돈이 빠지면서 유가가 크게 내려간다."
+    },
+    {
+      "term": "자사주 매입",
+      "desc": "회사가 자기 회사 주식을 시장에서 사들이는 것이다. 사려는 사람이 늘어나니 주가를 받쳐 주는 효과가 있는데, 매입 기간이 끝나면 그 받침이 사라져 주가에 부담이 될 수 있다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "item": "미국 연방정부 임시예산 시한(현지 11일 자정, 한국 시간 12일 오후) — 하원은 내년 3월 19일까지 쓰는 임시예산안을 통과시켰지만 상원 처리 결과는 확인 불가. 셧다운(정부 업무 일부 중단) 여부 확인"
+    },
+    {
+      "time": "14일(월) 09:00",
+      "item": "코스피·코스닥 개장 — 미국 반도체주 반등에 대한 반응, 외국인 7거래일 연속 순매도 여부"
+    },
+    {
+      "item": "14일(월) 일본은행 단칸(기업 체감경기 조사) 발표"
+    },
+    {
+      "time": "15일(화) 22:30",
+      "item": "미국 11월 생산자물가(PPI) 발표(예정) — 물가 압력이 기업 단계에서도 남아 있는지 확인"
+    },
+    {
+      "time": "16일(수) 22:30",
+      "item": "미국 11월 소매판매 발표(예정) — 미국 소비가 얼마나 튼튼한지"
+    },
+    {
+      "item": "17일(목) 유럽중앙은행(ECB) 통화정책회의, 18일(금) 일본은행(BOJ) 금리 결정 — 두 곳 모두 금리 인상 가능성이 거론됨"
+    },
+    {
+      "time": "18일(금) 06:30",
+      "item": "마이크론 회계 1분기 실적 발표 콘퍼런스콜(미국 17일 오후) — 삼성전자·SK하이닉스 등 메모리 반도체 경기의 바로미터"
+    }
+  ],
+  "sources": [
+    {
+      "t": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off (Yahoo Finance)",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+    },
+    {
+      "t": "美증시, AI 급락 하루만에 숨 고르기…나스닥 1.1%↑ (이데일리)",
+      "u": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01262806645677864"
+    },
+    {
+      "t": "뉴욕증시, 반도체주 반등에 혼조 마감…나스닥 1.09%↑ (블루밍비트)",
+      "u": "https://bloomingbit.io/feed/news/126442"
+    },
+    {
+      "t": "뉴욕증시 반등 국제유가 6.2% 급락…나스닥 1.4% 상승 (더페어)",
+      "u": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97414"
+    },
+    {
+      "t": "Wall St bounces back with pause in AI selling, decline in oil (MarketScreener/Reuters)",
+      "u": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726"
+    },
+    {
+      "t": "[마감시황] 코스피 5,064.32 마감…외국인·기관 동반 매도에 5.36% 급락 (서울신문)",
+      "u": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209"
+    },
+    {
+      "t": "3조 넘게 던진 외국인…5천피 또 위태 (한국경제)",
+      "u": "https://www.hankyung.com/article/2026121151051"
+    },
+    {
+      "t": "외국인 2조원 넘게 팔아치운 코스피…AI 충격에 5100선 위태 (파이낸셜뉴스)",
+      "u": "https://www.fnnews.com/news/202612111353424788"
+    },
+    {
+      "t": "World shares sink after inflation report sends US stocks tumbling (AP/KSAT)",
+      "u": "https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+    },
+    {
+      "t": "[오늘의 원화] 달러-원 1,327.7원…6.5원 올라 (토큰포스트)",
+      "u": "https://www.tokenpost.kr/news/insights/453435"
+    },
+    {
+      "t": "[외환] 달러인덱스 21개월만 최고 (KB Think)",
+      "u": "https://kbthink.com/news-list/view.html?newsId=20261211072924879"
+    },
+    {
+      "t": "Forex — New York Afternoon Update: Wall Street Rebounds as Oil Extends Its Plunge (The Library)",
+      "u": "https://thelibraryestate.com/forex-new-york-afternoon-update-wall-street-rebounds-as-oil-extends-its-plunge-dec-11-2026/"
+    },
+    {
+      "t": "US House votes to avert shutdown as Senate fails to advance own package (SCMP/Reuters)",
+      "u": "https://scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy"
+    },
+    {
+      "t": "Micron Technology to Report Fiscal First Quarter Results on December 17, 2026 (Micron)",
+      "u": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026"
+    },
+    {
+      "t": "Retail Sales and Producer Price Data Lead Week of Economic Releases Starting Dec. 14 (Wisevoter)",
+      "u": "https://wisevoter.com/world/us/2026/12/10/us-economic-data-calendar-week-december-14"
+    },
+    {
+      "t": "Forecasting the upcoming week: Another test for the ECB, BoE and BoJ (FXStreet)",
+      "u": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
+    }
+  ]
+}
