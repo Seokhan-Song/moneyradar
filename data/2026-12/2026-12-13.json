@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-13",
+  "weekday": "일",
+  "mood": "closed",
+  "closedNote": "주말 휴장",
+  "headline": "쉬어 가는 일요일, 다음 주는 '시험 주간': 미국은 셧다운(정부 업무 중단)을 막아 불안 하나를 덜었지만, 오라클·마이크론 실적, 미·중 정상회담(G20 마이애미), 미국 물가·소비 지표, 일본 금리 결정이 한꺼번에 몰려 AI 투자 걱정과 '금리 인상 시대'가 계속될지 판가름 나는 한 주",
+  "us_market": "주말이라 새로 열린 장은 없고, 직전 거래일인 11일(금, 미국 시간) 뉴욕증시는 혼조로 끝났다. 나스닥은 반도체주 반등에 1.09% 오른 23,587.96, S&P500은 0.28% 오른 7,066.17이었지만 다우는 0.31% 내린 48,993.88이었다. 한 주 전체로 보면 다우 약 -3~3.5%, S&P500 약 -3.2%, 나스닥 약 -2.5%, 중소형주 중심의 러셀2000 약 -4.6%로 2주 연속 하락했다. 하락의 두 축은 연준의 금리 인상(2026년 두 번째 인상, 4.00~4.25%)과 'AI 데이터센터에 쏟아붓는 돈을 계속 조달할 수 있느냐'는 걱정이었다. 실제로 엔비디아가 늦게 낸 분기 보고서에서 위험 요인을 언급했고, AI 데이터센터 업체 엔스케일이 미국 웨스트버지니아 데이터센터 공사를 멈췄다는 소식도 나왔다. 대형 은행주도 약세가 깊어져 JP모건이 한 주 동안 4.5% 떨어졌다.",
+  "kr_market": "오늘은 일요일이라 국내 증시는 쉰다. 직전 거래일인 11일(금) 코스피는 5.36% 폭락한 5,064.32, 코스닥은 3.53% 내린 707.88로 마감했다. 이번 주(7~11일) 외국인은 삼성전자와 SK하이닉스 두 종목만 약 4조 3,000억 원어치를 팔았는데, SK하이닉스가 약 2조 9,600억 원, 삼성전자가 약 1조 3,400억 원이었다. 내일(14일, 월) 장에서는 금요일 밤 미국 반도체지수가 4% 넘게 반등한 것이 일단 호재지만, 외국인 매도가 멈출지가 핵심이다. NH투자증권은 다음 주 코스피 예상 범위를 5,000~5,900으로 넓게 잡았고, '불확실성이 상당 부분 주가에 반영돼 일정만 무사히 지나가도 반등 계기가 될 수 있다'는 시각과 '반등 기대는 조절해야 한다'는 신중론이 함께 나온다. 한편 관세청 잠정치로 12월 1~10일 반도체 수출이 1년 전보다 크게(약 244%) 늘어, 주가와 달리 실제 수출 경기는 아직 강하다는 점도 눈여겨볼 만하다.",
+  "macro": "미 10년물 국채 금리는 11일 약 4.88~4.89%로 내려와 2주 만에 가장 낮은 수준이었다. 하루 전 장중 4.99%까지 올랐다가 유가 급락으로 물가 걱정이 줄며 되돌린 것이다. 다만 연준 점도표(위원들의 금리 예상)는 2027년에도 두 번 정도 더 올릴 수 있다는 그림이어서, 금리가 쉽게 내려가긴 어렵다는 경계가 남아 있다. 국제유가는 11일 하루 약 6% 떨어져 WTI가 약 77달러, 브렌트유가 80달러대 중반으로 약 4개월 만의 최저 수준이었다. 원/달러 환율은 11일 주간거래에서 1,327.7원으로 이틀 연속 올랐고(원화 약세), 그 뒤 야간거래 마감 수치는 확인 불가다. 주말 사이 미국 상원이 임시예산안을 통과시켜 정부 셧다운 위험이 내년 3월 19일까지 미뤄진 것은 시장 불안을 하나 덜어 주는 소식이다.",
+  "top_news": [
+    {
+      "title": "AI 투자 걱정의 시험대: 오라클(15일 새벽)·마이크론(18일 아침) 실적 발표",
+      "impact": "오라클은 AI 데이터센터를 짓기 위해 큰돈을 빌리고 있는 대표 기업이라, 실적과 투자 계획이 'AI 돈줄 걱정'을 키울지 줄일지 가늠할 첫 관문이다. 마이크론은 메모리 반도체 업황의 바로미터로, 숫자보다도 앞으로의 메모리 가격·수요 전망(가이던스)이 삼성전자·SK하이닉스 주가에 직접 영향을 줄 수 있다. 엔비디아의 위험 요인 언급, 엔스케일의 데이터센터 공사 중단처럼 불안 신호가 이어진 상황이라 두 회사가 실망스러우면 반도체주 하락이 다시 거세질 수 있다."
+    },
+    {
+      "title": "미국 셧다운 피했다…상원 임시예산 통과, 트럼프 서명 보도",
+      "impact": "미국 상원이 11일(현지) 82대 14로 내년 3월 19일까지 쓰는 임시예산안을 통과시켰고, 트럼프 대통령이 12일 서명했다고 보도됐다. 정부 업무가 멈추면 경제지표 발표가 밀리고 소비 심리도 나빠질 수 있었는데, 그 위험이 석 달 정도 미뤄졌다. 시장에는 작은 안도 요인이지만, 3월에 다시 같은 협상이 반복될 수 있다는 점은 남아 있다."
+    },
+    {
+      "title": "트럼프 '미·중 무역 휴전 연장하겠다'…G20 마이애미에서 시진핑과 올해 네 번째 만남 예정",
+      "impact": "내년 1월 10일 끝나는 관세 유예(무역 휴전)를 연장하겠다고 트럼프 대통령이 밝히면서 G20(14~15일, 미국 플로리다) 계기 정상회담에 관심이 쏠린다. 큰 돌파구는 없을 것이라는 전망이 많지만, 미국 의회가 첨단 반도체·장비의 대중 수출 통제를 강화하려는 움직임이 있어 엔비디아 등 AI 반도체 기업과 한국 반도체주에 영향을 줄 수 있다. 휴전이 무난히 연장되면 불확실성 하나가 줄어드는 셈이다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "셧다운과 임시예산",
+      "desc": "미국 정부는 의회가 예산을 통과시켜야 돈을 쓸 수 있다. 예산 합의가 안 되면 꼭 필요한 일 말고는 정부 업무가 멈추는데 이것이 셧다운이다. 이를 막으려고 '일단 몇 달만 지금처럼 쓰자'고 통과시키는 것이 임시예산(CR)이다."
+    },
+    {
+      "term": "무역 휴전(관세 유예)",
+      "desc": "두 나라가 서로 관세(수입품에 붙이는 세금)를 크게 올리며 싸우다가 '일정 기간은 더 올리지 말고 협상하자'고 잠시 멈춘 상태다. 기한이 다가오면 연장될지, 다시 관세 전쟁이 벌어질지가 시장의 관심사가 된다."
+    },
+    {
+      "term": "가이던스",
+      "desc": "기업이 실적을 발표할 때 '다음 분기에는 매출이 이 정도 될 것 같다'고 스스로 내놓는 전망이다. 주가는 지난 성적보다 앞으로의 기대에 더 크게 반응하기 때문에, 실적이 좋아도 가이던스가 실망스러우면 주가가 떨어지기도 한다."
+    },
+    {
+      "term": "점도표",
+      "desc": "미국 연준 위원들이 앞으로 기준금리가 어느 수준이 적당한지 각자 점을 찍어 모은 표다. 점들의 중간값이 올라가면 '금리를 더 올릴 생각이 있구나'라는 신호로 읽혀 주식 시장에는 부담이 된다."
+    },
+    {
+      "term": "트리플 위칭데이(세 마녀의 날)",
+      "desc": "주가지수 선물·옵션, 개별 주식 옵션 같은 파생상품의 만기가 한날에 겹치는 날이다. 만기를 앞두고 투자자들이 계약을 정리하느라 거래가 몰려 주가가 평소보다 크게 출렁일 수 있다. 미국은 이번 주 18일(현지)이 올해 마지막 만기일이다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "time": "14일(월) 오전",
+      "item": "일본은행 단칸(기업 체감경기 조사) 발표 — 18일 일본 금리 인상 여부를 가늠할 재료"
+    },
+    {
+      "time": "14일(월) 09:00",
+      "item": "코스피·코스닥 개장 — 금요일 미국 반도체주 반등 반영 여부, 외국인 순매도 지속 여부"
+    },
+    {
+      "item": "14~15일 G20 정상회의(미국 마이애미) — 미·중 정상회담, 무역 휴전 연장·반도체 수출 통제 논의 (회담 정확한 일시는 확인 불가)"
+    },
+    {
+      "time": "15일(화) 06:00~07:00",
+      "item": "오라클 회계 2분기 실적 발표(미국 14일 장 마감 후, 콘퍼런스콜 한국 시간 07:00) — AI 데이터센터 투자 자금 걱정의 시험대"
+    },
+    {
+      "time": "15일(화) 22:30",
+      "item": "미국 11월 생산자물가(PPI) 발표(예정)"
+    },
+    {
+      "time": "16일(수) 22:30",
+      "item": "미국 11월 소매판매 발표(예정), 같은 날 산업생산·S&P 구매관리자지수(PMI) 속보치"
+    },
+    {
+      "item": "17일(목) 유럽중앙은행(ECB) 통화정책회의 / 17~18일 일본은행(BOJ) 금융정책결정회의 — 로이터 조사에서 전문가 대부분이 1.25%→1.50% 인상 예상"
+    },
+    {
+      "time": "18일(금) 06:30",
+      "item": "마이크론 회계 1분기 실적 콘퍼런스콜 — 메모리 가격·수요 전망이 삼성전자·SK하이닉스에 직결"
+    },
+    {
+      "item": "18일(금, 미국 시간) 미국 트리플 위칭(파생상품 동시 만기), 나이키·제너럴밀스 등 실적"
+    }
+  ],
+  "sources": [
+    {
+      "t": "[이번주 증시는?] 반등 기대 꺾은 '검은 금요일'…다음 주도 AI 불안감 지속될까 (파이낸셜뉴스)",
+      "u": "https://www.fnnews.com/news/202612111602009042"
+    },
+    {
+      "t": "美 반도체주 반등에 코스피 5000선 지킬까…마이크론·오라클 실적에 쏠린 눈 (녹색경제신문)",
+      "u": "https://www.greened.kr/news/articleView.html?idxno=357275"
+    },
+    {
+      "t": "외국인 삼성전자·SK하이닉스 일주일 새 4.3조 팔았다…美 반도체 급반등, 월요일 증시는 (데일리25)",
+      "u": "https://www.daily25news.com/news/articleView.html?idxno=10128"
+    },
+    {
+      "t": "Weekly market drivers: Fed hikes and AI funding doubts drag indexes 3% lower (Investing.com)",
+      "u": "https://www.investing.com/news/stock-market-news/weekly-market-drivers-fed-hikes-and-ai-funding-doubts-drag-indexes-3-lower-93CH-5082595"
+    },
+    {
+      "t": "The Week Ahead: Inflation Data, Final Triple-Witching of 2026 (Finviz/Schaeffer's)",
+      "u": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "t": "US Senate passes bill to avert government shutdown, sending it to Trump (Al Jazeera)",
+      "u": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+    },
+    {
+      "t": "Senate passes stopgap bill to keep government open and avert a shutdown (Federal News Network/AP)",
+      "u": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/"
+    },
+    {
+      "t": "Trump Signs Stopgap Bill To Prevent Government Shutdown (Yahoo/IBTimes)",
+      "u": "https://www.yahoo.com/news/politics/articles/trump-signs-stopgap-bill-prevent-191029163.html"
+    },
+    {
+      "t": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement (Oracle)",
+      "u": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "t": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami (SCMP)",
+      "u": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+    },
+    {
+      "t": "Trump signals extension of US-China trade truce (Gulf News/AFP)",
+      "u": "https://gulfnews.com/business/economy/trump-signals-extension-of-us-china-trade-truce-1.500779303"
+    },
+    {
+      "t": "What to expect when Xi Jinping and Donald Trump meet for a fourth time in 2026 (SCMP)",
+      "u": "https://scmp.com/news/china/diplomacy/article/3377240/what-expect-when-xi-jinping-and-donald-trump-meet-4th-time-2026"
+    },
+    {
+      "t": "Previewing the G20 Summit in Miami (FDD)",
+      "u": "https://www.fdd.org/analysis/previewing-the-g20-summit-in-miami/"
+    },
+    {
+      "t": "US 10-Year Treasury yield news stream (Trading Economics)",
+      "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/608952"
+    }
+  ]
+}
