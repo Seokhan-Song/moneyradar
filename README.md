@@ -46,3 +46,10 @@ node scripts/add-day.mjs /경로/오늘.json
 - `mood`: `up` / `down` / `flat` / `closed`
 - `weekday`: 한 글자(월~일), 날짜와 맞아야 함
 - `checkpoints[].time`은 선택, 나머지 필드는 필수
+
+### 형광펜 표시
+
+- 문장 속 중요한 정보를 `==` 로 감싸면 사이트에서 형광펜으로 칠해집니다. 예: `코스피는 ==5.36% 폭락한 5,064.32==로 마감했다.`
+- 쓸 수 있는 곳: `headline`, `us_market`, `kr_market`, `macro`, `top_news[].title/impact`, `concepts[].term/desc`, `checkpoints[].item`
+- 핵심 수치(지수 종가·등락률·환율·금리·유가), 시장을 움직인 결정적 사건, 오늘 꼭 봐야 할 일정에만 씁니다. 문단(필드)마다 1~3곳 정도가 알맞고, 너무 많이 칠하면 강조 효과가 사라집니다.
+- `==` 는 반드시 짝을 맞춰야 하며, 짝이 안 맞으면 `add-day.mjs` 검사에서 오류가 납니다.

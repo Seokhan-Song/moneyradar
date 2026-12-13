@@ -54,6 +54,17 @@ export function validate(day) {
   (day.sources || []).forEach((s, i) => {
     if (s && typeof s.u === "string" && !/^https?:\/\//.test(s.u)) errs.push(`sources[${i}].u는 http(s) 주소여야 함`);
   });
+  // 형광펜 표시(==중요 정보==)가 짝이 맞는지 검사
+  const checkHl = (v, where) => {
+    if (typeof v !== "string") return;
+    const n = (v.match(/==/g) || []).length;
+    if (n % 2 !== 0) errs.push(`${where}의 형광펜 표시(==)가 짝이 맞지 않음`);
+    else if (/====/.test(v) || /==\s*==/.test(v)) errs.push(`${where}에 빈 형광펜 표시(====)가 있음`);
+  };
+  for (const k of ["headline", "us_market", "kr_market", "macro"]) checkHl(day[k], k);
+  (day.top_news || []).forEach((it, i) => { checkHl(it?.title, `top_news[${i}].title`); checkHl(it?.impact, `top_news[${i}].impact`); });
+  (day.concepts || []).forEach((it, i) => { checkHl(it?.term, `concepts[${i}].term`); checkHl(it?.desc, `concepts[${i}].desc`); });
+  (day.checkpoints || []).forEach((it, i) => checkHl(it?.item, `checkpoints[${i}].item`));
   // 깨진 글자(유니코드 대체 문자) 검사
   if (JSON.stringify(day).includes("�")) errs.push("깨진 글자(�)가 포함되어 있음");
   return errs;

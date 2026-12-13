@@ -26,6 +26,8 @@
     --closed-soft:#ECEDF2;
     --border:#E1E3EB;
     --shadow: 0 1px 2px rgba(20,21,31,.04), 0 8px 24px -12px rgba(20,21,31,.18);
+    --hl:rgba(255,214,0,.55);
+    --hl-text:inherit;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
@@ -46,6 +48,8 @@
       --closed-soft:#20222F;
       --border:#2A2D3D;
       --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.5);
+      --hl:rgba(250,204,21,.85);
+      --hl-text:#14151F;
     }
   }
   *{box-sizing:border-box;}
@@ -103,6 +107,15 @@
   .badge.flat{background:var(--flat-soft);color:var(--flat);}
   .badge.closed{background:var(--closed-soft);color:var(--closed);}
   .headline{font-size:19px;font-weight:700;line-height:1.45;margin:4px 0 18px;}
+  /* 형광펜: 데이터 문장 속 ==중요 정보== 를 표시 */
+  mark.hl{
+    background:linear-gradient(transparent 40%, var(--hl) 40%, var(--hl) 92%, transparent 92%);
+    color:var(--hl-text);font-weight:600;padding:0 2px;border-radius:2px;
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) mark.hl{background:var(--hl);}
+  }
   .closedNote{font-size:13px;color:var(--text-dim);margin:-8px 0 16px;}
   section.block{margin-bottom:18px;}
   section.block h3{font-size:13px;font-weight:700;color:var(--accent);margin:0 0 8px;letter-spacing:.01em;}
@@ -161,6 +174,8 @@ let activeDate = null;
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// 이스케이프한 뒤 ==중요 정보== 만 형광펜(<mark>)으로 바꿈
+const hl = s => esc(s).replace(/==([^=\n]+?)==/g, '<mark class="hl">$1</mark>');
 const safeUrl = u => /^https?:\/\//.test(String(u || "")) ? esc(u) : "#";
 
 function fmtDate(d){ return d.replaceAll("-", "."); }
@@ -225,12 +240,12 @@ async function selectDay(date){
 function section(title, inner){ return inner ? `<section class="block"><h3>${title}</h3>${inner}</section>` : ""; }
 
 function renderCard(d){
-  const p = v => v ? `<p>${esc(v)}</p>` : "";
+  const p = v => v ? `<p>${hl(v)}</p>` : "";
   const items = (arr, a, b, cls) => (arr && arr.length)
-    ? `<div class="list ${cls}">` + arr.map(x => `<div class="item"><div class="t">${esc(x[a])}</div><div class="d">${esc(x[b])}</div></div>`).join("") + `</div>`
+    ? `<div class="list ${cls}">` + arr.map(x => `<div class="item"><div class="t">${hl(x[a])}</div><div class="d">${hl(x[b])}</div></div>`).join("") + `</div>`
     : "";
   const checks = (d.checkpoints && d.checkpoints.length)
-    ? `<ul class="checks">` + d.checkpoints.map(c => `<li>${c.time ? `<span class="when">${esc(c.time)}</span>` : ""}${esc(c.item)}</li>`).join("") + `</ul>`
+    ? `<ul class="checks">` + d.checkpoints.map(c => `<li>${c.time ? `<span class="when">${esc(c.time)}</span>` : ""}${hl(c.item)}</li>`).join("") + `</ul>`
     : "";
   const sources = (d.sources && d.sources.length)
     ? `<ul class="sources">` + d.sources.map(s => `<li><a href="${safeUrl(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("") + `</ul>`
@@ -241,7 +256,7 @@ function renderCard(d){
       <span class="date">${esc(fmtDate(d.date))} (${esc(d.weekday)})</span>
       <span class="badge ${esc(d.mood)}">${esc(MOOD_LABEL[d.mood] || d.mood)}</span>
     </div>
-    <div class="headline">${esc(d.headline)}</div>
+    <div class="headline">${hl(d.headline)}</div>
     ${d.closedNote ? `<div class="closedNote">${esc(d.closedNote)}</div>` : ""}
     ${section("🌎 글로벌 증시 동향", p(d.us_market))}
     ${section("🇰🇷 국내 증시 및 주요 이슈", p(d.kr_market))}
