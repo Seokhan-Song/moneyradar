@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-14",
+  "weekday": "월",
+  "mood": "down",
+  "headline": "'시험 주간' 첫날, 코스피 5,000선 지키기: 지난주 금요일 5.36% 폭락(5,064.32) 뒤 처음 열리는 장. 미국 반도체주 반등(필라델피아 반도체지수 +4.2%)은 반가운 재료지만, 외국인 매도가 멈출지와 오늘 밤 오라클 실적·G20 미·중 만남이 AI 투자 걱정을 덜어 줄지가 관건",
+  "us_market": "주말이라 미국에서 새로 열린 장은 없고, 마지막 거래일인 11일(금, 미국 시간) 뉴욕증시는 엇갈렸다. 나스닥은 1.09% 오른 23,587.96, S&P500은 0.28% 오른 7,066.17이었지만 다우는 0.31% 내린 48,993.88로 끝났다. 필라델피아 반도체지수는 전날 4.7% 급락을 딛고 4.2% 올랐고, 브로드컴은 한 주 동안 10% 넘게 올라 반도체 안에서도 종목별 온도 차가 컸다. 반대로 코어위브(주간 약 -15%)·네비우스(주간 약 -17%) 같은 'AI 클라우드 임대' 기업들은 엔비디아가 협력사의 자금 조달·전력·부지 위험을 언급한 뒤 크게 밀렸다. 한 주 전체로는 다우 약 -3.5%, S&P500 약 -3.2%, 나스닥 약 -2.5%로 2주 연속 하락했다. 일본 닛케이225는 11일 약 3.8% 내린 57,564.61로 마감했고, 오늘 아침 발표되는 일본은행 단칸(기업 체감경기 조사)이 이번 주 금요일 일본 금리 인상 여부를 가늠할 재료로 꼽힌다.",
+  "kr_market": "직전 거래일인 11일(금) 코스피는 5.36% 폭락한 5,064.32로 마감해 한 주 동안 3.38% 내렸고, 코스닥은 707.88이었다. 지난주(7~11일) 외국인은 코스피에서 약 5조 8,000억~6조 4,000억 원(언론사마다 집계 차이)을 팔았는데, SK하이닉스 약 2조 9,600억 원, 삼성전자 약 1조 3,000억 원 등 반도체 두 종목에 매도가 집중됐다. 개인은 약 2조 원을 사들였고 그 대부분이 삼성전자였다. 오늘은 금요일 밤 미국 반도체주 반등 덕에 낙폭이 컸던 반도체 대형주 중심의 반발 매수가 기대되지만, 증권가는 '외국인이 돌아와야 반등이 이어진다'는 조건을 단다. 증권가가 제시한 이번 주 코스피 예상 범위는 5,000~5,900으로 넓은데, 그만큼 오라클(15일 아침)·마이크론(18일 아침) 실적과 미국 물가 지표에 따라 방향이 크게 갈릴 수 있다는 뜻이다. 연말 배당 기준일이 다가오면서 배당·주주환원 종목에 돈이 몰릴 수 있다는 시각도 나온다.",
+  "macro": "미 10년물 국채 금리는 11일 약 4.88%로 한 주 동안 0.1%포인트 남짓 내려 2주 만에 가장 낮았다. 유가 급락으로 물가 걱정이 조금 줄어든 덕분이다. 하지만 2년물 금리는 약 4.75%로 버티고 있고, 시장(CME 페드워치)은 연준이 1월에 금리를 한 번 더 올릴 확률을 80% 안팎으로 본다. 국제유가는 11일 WTI가 배럴당 77.20달러, 브렌트유가 84.77달러로 하루 약 6%, 한 주 약 7% 떨어져 8월 이후 가장 낮다. 이란을 둘러싼 긴장이 누그러질 수 있다는 기대와 내년 원유 공급이 넉넉하다는 전망 때문인데, 주말 사이 '추가 공격 가능성도 남아 있다'는 발언도 나와 변동성은 여전하다. 달러는 주간 기준 7주 연속 올라 달러인덱스가 105.5 수준이며, 원/달러 환율은 11일 주간거래에서 1,327.7원으로 마감했다(이후 야간거래 마감치는 확인 불가).",
+  "top_news": [
+    {
+      "title": "오늘 밤(한국 시간 15일 아침) 오라클 실적 발표 — AI 데이터센터 투자 걱정의 첫 시험대",
+      "impact": "오라클은 AI 기업들에 클라우드·데이터센터를 빌려주려고 막대한 돈을 빌려 투자하는 대표 기업이다. 시장 예상은 주당순이익 1.89달러, 매출 약 213억 달러다. 숫자보다 '새로 따낸 계약이 실제 현금으로 들어오는지', '투자 지출을 얼마나 더 늘릴지'가 핵심이다. 결과가 좋으면 엔비디아·브로드컴과 SK하이닉스·삼성전자까지 안도할 수 있지만, 실망스러우면 지난주의 'AI 투자 거품' 걱정이 다시 커질 수 있다."
+    },
+    {
+      "title": "엔비디아 '칩을 팔지 않고 빌려주겠다'…해외 클라우드 업체 대상 판매 방식 전환",
+      "impact": "젠슨 황 CEO는 의회 비공개 청문회 자료에서 해외 지역 클라우드 업체에는 칩·서버를 팔지 않고 엔비디아가 소유권을 유지한 채 빌려주겠다고 밝혔다. 칩이 중국으로 몰래 흘러가는 것을 막고, 어디서 누가 쓰는지 추적하려는 목적이다. 빚을 내 칩을 사던 작은 AI 클라우드 업체의 자금 부담은 줄 수 있지만, 엔비디아는 낡은 장비의 가치 하락 위험을 떠안게 된다. 반도체를 둘러싼 수출 통제가 기업의 사업 방식까지 바꾸고 있다는 점에서 주목할 뉴스다."
+    },
+    {
+      "title": "G20 마이애미 정상회의 개막(14~15일)…트럼프·시진핑, 무역 휴전 연장 논의",
+      "impact": "미·중 관세 유예(무역 휴전)는 내년 1월 10일 끝난다. 트럼프 대통령은 연장하겠다고 했지만 중국은 아직 공식 확인을 하지 않았고, 백악관도 '큰 발표는 기대하지 않는다'고 선을 그었다. 두 정상은 회의 기간 중 따로 만날 예정이다(15일 폐막 뒤 만찬으로 보도). 연장이 문서로 확인되면 수출 비중이 큰 한국 증시에 안도 요인이지만, 새 관세나 AI 반도체 수출 규제 이야기가 나오면 반도체주에 부담이 될 수 있다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "단칸(短観)",
+      "desc": "일본은행이 1년에 네 번 기업 1만여 곳에 '요즘 경기 어때요?'라고 묻는 설문 조사다. '좋다'는 기업 비율에서 '나쁘다'는 비율을 뺀 숫자(DI)가 클수록 기업들이 경기를 좋게 본다는 뜻이라, 일본은행이 금리를 올릴지 판단할 때 중요하게 참고한다."
+    },
+    {
+      "term": "외국인 순매도",
+      "desc": "외국인 투자자가 산 주식보다 판 주식이 더 많은 상태다. 한국 증시에서 외국인 비중이 커서, 외국인이 계속 팔면 삼성전자·SK하이닉스 같은 대형주와 코스피 지수가 크게 흔들린다. 지난주 외국인이 반도체 두 종목을 4조 원 넘게 판 것이 폭락의 큰 원인이었다."
+    },
+    {
+      "term": "AI 클라우드(네오클라우드)",
+      "desc": "엔비디아 칩을 잔뜩 사서 데이터센터를 짓고, 그 계산 능력을 AI 회사에 시간 단위로 빌려주는 신생 기업들(코어위브, 네비우스 등)이다. 칩을 사느라 큰 빚을 지는 경우가 많아, 금리가 오르거나 자금 줄이 막히면 가장 먼저 흔들린다."
+    },
+    {
+      "term": "주당순이익(EPS)",
+      "desc": "회사가 번 순이익을 주식 수로 나눈 값으로, '주식 한 주가 얼마를 벌었나'를 보여 준다. 실적 발표 때 실제 EPS가 시장 예상보다 높으면 '어닝 서프라이즈', 낮으면 '어닝 쇼크'라고 부르며 주가가 크게 움직인다."
+    },
+    {
+      "term": "배당기준일",
+      "desc": "배당금을 받을 주주를 정하는 날이다. 이날 주식을 갖고 있는 것으로 기록돼야 배당을 받을 수 있어서, 연말이 다가오면 배당을 많이 주는 종목에 사려는 수요가 몰리기도 한다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "time": "08:50(통상)",
+      "item": "일본은행 12월 단칸 발표 — 대형 제조업 체감경기 개선 여부(전문가 예상 +25~26, 9월 +24). 18일 일본 금리 인상 판단 재료"
+    },
+    {
+      "time": "09:00",
+      "item": "코스피·코스닥 개장 — 5,000선 지지 여부, 외국인 순매도가 멈추는지, 반도체 대형주 반등 강도"
+    },
+    {
+      "item": "14~15일 G20 정상회의(미국 마이애미) — 미·중 정상 회동에서 무역 휴전(1월 10일 만료) 연장이 문서로 확인되는지"
+    },
+    {
+      "item": "14일(월, 미국 시간) 무살렘 세인트루이스 연은 총재 발언 — 1월 추가 금리 인상 힌트"
+    },
+    {
+      "time": "15일(화) 06:00~07:00",
+      "item": "오라클 회계 2분기 실적 발표 및 콘퍼런스콜 — AI 데이터센터 투자와 현금 흐름"
+    },
+    {
+      "time": "15일(화) 22:30",
+      "item": "미국 11월 생산자물가(PPI)·12월 뉴욕 제조업지수 발표"
+    },
+    {
+      "time": "16일(수) 22:30",
+      "item": "미국 11월 소매판매 발표(전문가들은 전월과 비슷한 수준 예상)"
+    },
+    {
+      "item": "17일(목) 유럽중앙은행(ECB)·영란은행(BOE) 금리 결정, 18일(금) 일본은행 금리 결정 — 세 곳 모두 인상 가능성 거론"
+    },
+    {
+      "time": "18일(금) 06:30",
+      "item": "마이크론 회계 1분기 실적 콘퍼런스콜(회사 제시 매출 615억 달러 안팎) — 삼성전자·SK하이닉스 메모리 업황의 바로미터"
+    }
+  ],
+  "sources": [
+    {
+      "t": "5000도 위태로운 코스피…이번주 운명은 여기에 달렸다[주간 증시 전망] - 파이낸셜뉴스",
+      "u": "https://www.fnnews.com/news/202612130949166417"
+    },
+    {
+      "t": "[증시전망대] 오라클·마이크론 실적이 분수령…AI 투자·메모리 업황 시험대 - 디지털타임스",
+      "u": "https://www.dt.co.kr/article/12100291"
+    },
+    {
+      "t": "[주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다 - 이투데이",
+      "u": "https://www.etoday.co.kr/news/view/2659982"
+    },
+    {
+      "t": "Stock Market at Close, December 11, 2026: Nasdaq Rebounds 1.1% but Wall Street Ends a Rough Week",
+      "u": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week"
+    },
+    {
+      "t": "The Weekly Spread: Oil Slide and AI Jitters Fuel US Bond Rally, Dollar Extends Longest Streak Since 2024",
+      "u": "https://finance.yahoo.com/economy/policy/articles/weekly-spread-oil-slide-ai-004434270.html"
+    },
+    {
+      "t": "Treasury Rate Regime After the Fed's Hike: Yields Fall on the Week",
+      "u": "https://leprivatebanker.com/2026/12/11/treasury-rate-regime-after-the-feds-hike-yields-fall-on-the-week-as-futures-price-two-more-increases/"
+    },
+    {
+      "t": "The Week Ahead: US November PPI and Retail Sales, Micron and Oracle Earnings and 'Triple Witching'",
+      "u": "https://www.hkmoneyclub.com/en/2026/12/13/the-week-ahead-us-november-ppi-and-retail-sales-due-back-to-back-micron-and-oracle-earnings-and-triple-witching-to-hit/"
+    },
+    {
+      "t": "What To Expect In Markets This Week: ORCL, MU, NKE Earnings, Fed Speeches, PPI - Stocktwits",
+      "u": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw"
+    },
+    {
+      "t": "Week ahead: Oracle, Micron, US retail sales and three rate decisions - MLQ",
+      "u": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/"
+    },
+    {
+      "t": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - Business Standard(Reuters)",
+      "u": "https://www.business-standard.com/amp/technology/tech-news/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-126121300159_1.html"
+    },
+    {
+      "t": "Xi Lands in Miami as the White House Lowers Expectations - Latin Times",
+      "u": "https://www.latintimes.com/trump-xi-miami-summit-tariff-truce-602672"
+    },
+    {
+      "t": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes - EnergyNow",
+      "u": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+    },
+    {
+      "t": "Oil Price Today: Brent $84.77, Lowest Settle Since August - FinanceFeeds",
+      "u": "https://financefeeds.com/oil-price-today-brent-84-77-sunday-futures-reopen-lowest-settle-since-august-bull-90-bear-79/"
+    },
+    {
+      "t": "日銀短観予測（2026年12月調査） - 第一生命経済研究所",
+      "u": "https://www.dlri.co.jp/report/macro/684219.html"
+    },
+    {
+      "t": "2026年12月日銀短観予想 - 大和総研",
+      "u": "https://www.dir.co.jp/report/research/economics/japan/20261209_026242.html"
+    }
+  ]
+}
