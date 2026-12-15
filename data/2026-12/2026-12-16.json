@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-16",
+  "weekday": "수",
+  "mood": "down",
+  "headline": "'엔비디아 쇼크'와 '물가 부담'이 겹친 아침: 엔비디아가 ==중국용 AI 칩 출하를 멈췄다==는 소식에 주가가 연중 최저로 밀렸고, 근원 생산자물가까지 예상보다 높게 나오며 ==다우가 786포인트(-1.6%) 급락==했다. 어제 외국인 2.8조 원 매도에 5,010까지 밀린 코스피가 5,000선을 지킬지가 오늘의 관건",
+  "us_market": "15일(미국 시간) 뉴욕증시는 이틀 연속 하락했다. ==다우는 786.04포인트(1.6%) 내린 47,713.51, S&P500은 91.12포인트(1.3%) 내린 6,893.46, 나스닥은 202.32포인트(0.9%) 내린 23,106.43==으로 마감했고, 다우와 나스닥은 올해 상승분을 모두 반납해 연초보다 낮아졌다. 로이터 보도로 ==엔비디아가 미국 수출 규제에 맞춰 성능을 낮춘 중국용 AI 칩 4종의 출하를 중단==했다는 소식이 전해지며 엔비디아는 3%대 하락해 연중 최저가로 마감했다. 반면 오라클은 전날 발표한 호실적 덕분에 약 10% 급등했고, 클라우드플레어도 대형 AI 계약으로 10% 넘게 올라 'AI 안에서도 종목별로 갈리는' 모습이었다. 다우 하락은 아메리칸익스프레스(-3.5%)·비자(-2.7%) 같은 카드사가 주도했다. 아시아에서는 15일 일본 닛케이225가 AI주 약세로 0.83% 내린 58,198.21에 마감했다.",
+  "kr_market": "직전 거래일인 15일(화) 코스피는 ==121.20포인트(2.36%) 내린 5,010.04==로 마감했다. 장중에는 4,899.99까지 떨어져 12거래일 만에 5,000선을 내줬다가 막판에 겨우 회복했다. 하락을 이끈 것은 ==외국인의 약 2조 8,000억 원 순매도==로, 개인(약 1조 6,900억 원)과 기관(약 3,000억 원)이 사들였지만 역부족이었다. 삼성전자(-2.17%)·SK하이닉스(-3.02%) 등 반도체 대형주와 삼성바이오로직스(-6.25%)·셀트리온(-5.08%)이 크게 내렸고, 코스닥은 오히려 0.86% 오른 740.52로 마감했다. 오늘은 간밤 엔비디아 중국 칩 출하 중단 소식과 미국 3대 지수 하락이 반도체주에 부담이지만, 오라클 급등이 AI 투자 수요가 살아 있다는 신호도 함께 줘서 ==5,000선 지지 여부==를 지켜봐야 한다.",
+  "macro": "원/달러 환율은 15일 ==1,344.4원으로 하루 만에 22.1원 급등==(원화 가치 급락)했다. 코스피 급락과 외국인의 대규모 주식 매도, 달러 강세가 겹친 결과다. 미국 11월 생산자물가(PPI)는 전월 대비 0.1% 내려 예상과 비슷했지만, 에너지·식품을 뺀 ==근원 PPI는 0.4% 올라 예상(0.2%)의 두 배==였다. 연준의 뉴욕 연은 총재 윌리엄스도 내년에 추가 긴축이 필요할 수 있다고 말해, 시장은 내년 1월 금리 인상 가능성을 80% 이상으로 보고 있다. 다만 미 10년물 국채 금리는 약 4.84%로 소폭 내렸다. 국제유가는 공급 과잉·수요 둔화 걱정에 ==WTI가 1.9% 내린 배럴당 76.08달러==로 마감해 약 4개월 만의 최저 수준이고, 브렌트유도 83달러 안팎으로 밀렸다.",
+  "top_news": [
+    {
+      "title": "엔비디아, ==중국용 AI 칩 출하 중단==…주가 연중 최저",
+      "impact": "엔비디아는 미국 규제에 맞춰 일부러 성능을 낮춘 중국 전용 칩까지 출하를 멈췄다. 중국 빅테크들이 대량 주문한 신제품(수십조 원 규모)의 공급도 불투명해졌고, 미국 의회에서는 수출 허가를 아예 취소하라는 압박까지 나왔다. 엔비디아 주가는 10월 고점보다 ==약 50% 낮아진== 상태로, 엔비디아에 메모리를 공급하는 국내 반도체주에도 부담 요인이다."
+    },
+    {
+      "title": "오라클 ==약 10% 급등==…'AI 수요는 여전히 강하다'",
+      "impact": "오라클은 매출이 38% 늘고 구글·메타와 대규모 클라우드 계약을 따냈다는 소식에 하루 만에 10% 가까이 올랐다. 같은 날 엔비디아는 떨어지고 오라클은 오르면서, 시장이 'AI 전체'가 아니라 ==종목별 실적과 위험 요인을 따로 따지기 시작==했다는 점을 보여 준다. 다만 막대한 투자로 현금이 빠르게 줄고 있다는 걱정은 남아 있다."
+    },
+    {
+      "title": "근원 생산자물가 ==예상의 두 배==…다우·나스닥 연초 대비 마이너스",
+      "impact": "근원 PPI 상승은 기업들이 앞으로 소비자 가격을 올릴 수 있다는 신호라, 연준이 내년 초 금리를 또 올릴 것이라는 예상이 강해졌다. 금리가 높아지면 기업의 이자 부담이 커지고 주식의 매력이 줄어든다. 공포지수(VIX)도 25 위로 올라 투자자 불안이 커진 상태다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "근원 물가(근원 PPI)",
+      "desc": "전체 물가에서 날씨·국제 정세에 따라 크게 출렁이는 ==에너지와 식품 가격을 뺀 물가==다. 휘발유 값이 많이 내리면 전체 물가는 낮아 보이지만, 근원 물가가 오르면 물가가 실제로는 쉽게 안 잡히고 있다는 뜻이라 중앙은행이 더 중요하게 본다."
+    },
+    {
+      "term": "수출 통제",
+      "desc": "정부가 안보 등의 이유로 특정 물건을 특정 나라에 팔지 못하게 막는 제도다. 미국은 첨단 AI 칩이 중국에 가지 못하게 막고 있어서, 엔비디아는 ==성능을 낮춘 중국 전용 칩==을 만들어 팔아 왔는데 이번에 그것마저 멈췄다."
+    },
+    {
+      "term": "외국인 순매도",
+      "desc": "외국인 투자자가 산 주식보다 ==판 주식이 더 많은 상태==다. 외국인이 한국 주식을 팔고 받은 원화를 달러로 바꾸면 달러 수요가 늘어 환율이 오르기 쉽다. 어제 코스피 급락과 환율 22원 급등이 함께 나타난 이유다."
+    },
+    {
+      "term": "연초 대비 수익률(YTD)",
+      "desc": "올해 첫 거래일과 비교해 지금 얼마나 오르거나 내렸는지를 나타낸다. 어제 다우와 나스닥이 ==올해 오른 만큼을 모두 반납==해 1년 동안 사실상 제자리 혹은 손실이 됐다는 뜻이다."
+    },
+    {
+      "term": "VIX(공포지수)",
+      "desc": "앞으로 30일 동안 미국 주식시장이 얼마나 크게 흔들릴지에 대한 투자자들의 예상을 숫자로 나타낸 지표다. 보통 ==20을 넘으면 불안이 큰 상태==로 보며, 어제는 25를 넘었다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "time": "장중",
+      "item": "코스피 ==5,000선 지지 여부==와 외국인 매도 지속 여부, 엔비디아 소식에 따른 반도체주 흐름"
+    },
+    {
+      "time": "오전",
+      "item": "==트럼프·시진핑 마이애미 만찬== 결과 — 내년 1월 10일 끝나는 미·중 무역 휴전 연장 언급이 있는지 (백악관은 큰 발표 없는 친교 자리라고 밝힘)"
+    },
+    {
+      "time": "22:30",
+      "item": "==미국 11월 소매판매== 발표 — 미국 소비가 버티는지 확인할 지표"
+    },
+    {
+      "time": "17일",
+      "item": "유럽중앙은행(ECB)·영란은행 금리 결정, 미국 러트닉 상무장관 상원 청문회(엔비디아 수출 허가 문제)"
+    },
+    {
+      "time": "18일 새벽",
+      "item": "마이크론 실적 발표 — 메모리 반도체 업황을 보여 줘 삼성전자·SK하이닉스에 영향"
+    },
+    {
+      "time": "18일",
+      "item": "일본은행 금리 결정"
+    }
+  ],
+  "sources": [
+    {
+      "t": "How major US stock indexes fared Tuesday 12/15/2026 (AP/Yahoo Finance)",
+      "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+    },
+    {
+      "t": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today (Kiplinger)",
+      "u": "https://www.kiplinger.com/investing/stocks/dow-dives-786-points-as-american-express-visa-slide-stock-market-today"
+    },
+    {
+      "t": "Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10% (Invezz)",
+      "u": "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/"
+    },
+    {
+      "t": "Stock Market Today: December 15, 2026 (TheStreet Pro)",
+      "u": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+    },
+    {
+      "t": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky (Yahoo Finance)",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html"
+    },
+    {
+      "t": "Stock market today: Dow erases 2026 gains as Nvidia stock falls (Yahoo Finance)",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html"
+    },
+    {
+      "t": "[마감시황]코스피 2.36% 급락해 5010.04 마감…장중 4899.99까지 밀려 (서울신문)",
+      "u": "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167"
+    },
+    {
+      "t": "[마감시황] 코스피 2.36% 급락, 5010.04 마감…간신히 5000선 사수 (폴리뉴스)",
+      "u": "https://www.polinews.co.kr/news/articleView.html?idxno=750788"
+    },
+    {
+      "t": "코스피, 외국인 2.8조 매도 폭탄에 2.36% 급락 마감 (프리진뉴스)",
+      "u": "https://www.freezinenews.com/news/articleView.html?idxno=32397"
+    },
+    {
+      "t": "코스피 급락에 달러 강세까지…환율 22.1원 뛰었다 (JKN)",
+      "u": "https://news.jkn.co.kr/post/1167836"
+    },
+    {
+      "t": "엔비디아, 중국용 저사양 AI 칩마저 출하 중단 (중앙이코노미뉴스)",
+      "u": "https://www.joongangenews.com/news/articleView.html?idxno=571228"
+    },
+    {
+      "t": "엔비디아 주가 52주 신저가…중국 AI칩 출하 중단 여파는? (톱스타뉴스)",
+      "u": "https://topstarnews.net/news/articleView.html?idxno=16301693"
+    },
+    {
+      "t": "엔비디아, 결국 中시장 포기하나…수출허용 AI칩도 출하 중단 (한국경제)",
+      "u": "https://www.hankyung.com/article/202612152106i"
+    },
+    {
+      "t": "Oil settles lower as Brent drops to $83.17 (GlobalEye24)",
+      "u": "https://globaleye24.com/news/oil-settles-lower-as-brent-drops-to-83-17-5565"
+    },
+    {
+      "t": "Brent falls 2.3% as demand worries outweigh shipping threats (PiQ)",
+      "u": "https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats"
+    },
+    {
+      "t": "Nikkei 225 Closes 0.83% Lower at 58,198.21 Amid AI Worries (ad-hoc-news)",
+      "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-0-83-prozent-lower-at-58-198-21-amid-ai-worries/70674505"
+    },
+    {
+      "t": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu (Yahoo Finance)",
+      "u": "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html"
+    },
+    {
+      "t": "12월 15일 장 시작 전 브리핑 (Hitchstock)",
+      "u": "https://hitchstock.com/reports/2026-12-15-pre-open"
+    },
+    {
+      "t": "December 14–18 Economic Calendar: US Producer Prices, Oracle and Micron Earnings (Stockhub)",
+      "u": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+    }
+  ]
+}
