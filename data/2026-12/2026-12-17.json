@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-17",
+  "weekday": "목",
+  "mood": "up",
+  "headline": "'반도체의 반격'과 '마이크론 D-1': 미·중 반도체 협력 기대와 마이크론·애플 대형 계약 소식에 ==나스닥이 1.48% 반등==했다. 코스피도 장중 4,862까지 밀렸다가 ==5,039.69로 5,000선을 지켰다==. 하지만 환율·금리·유가가 함께 오른 만큼, 오늘 밤 발표되는 ==마이크론 실적==이 반등이 이어질지를 가를 열쇠",
+  "us_market": "16일(미국 시간) 뉴욕증시는 사흘 만에 3대 지수가 모두 올랐다. ==S&P500은 약 1.2% 오른 6,974, 나스닥은 1.48% 오른 23,448==로 마감했고, 다우는 약 200포인트(0.4%) 오른 47,910선에서 끝났다. 상승을 이끈 것은 반도체였다. 중국 측이 '트럼프 대통령이 시진핑 주석에게 미국 반도체 수출을 늘릴 수 있다고 말했다'고 전하면서 ==필라델피아 반도체지수가 약 6% 급등==했다. 마이크론은 애플과 약 85억 달러 규모의 메모리 공급 계약을 맺었다는 소식에 크게 올랐고, AMD·브로드컴도 강세였다. 반면 엔비디아는 장중 상승폭을 상당 부분 반납해 '같은 반도체 안에서도 온도 차'가 있었다. 일본 닛케이225는 16일 장중 2% 넘게 빠졌다가 낙폭을 줄여 약 0.3% 내린 58,000선에서 마감했다.",
+  "kr_market": "어제(16일) 코스피는 ==29.65포인트(0.59%) 오른 5,039.69==로 마감했다. 전날 미국 증시 급락 여파로 2.5% 넘게 떨어진 채 출발해 장중 ==4,862.12까지 밀렸지만==, 반도체 대형주에 저가 매수가 몰리며 오후에 상승으로 돌아섰다. 삼성전자(+1.34%)·SK하이닉스(+1.82%)가 반등을 이끌었고, 미·중 정상이 반도체 협력에 합의했다는 중국 외교부 발표도 힘이 됐다. 다만 외국인은 약 9,400억 원을 순매도해 ==9거래일 연속 '팔자'==를 이어갔고, 코스닥은 로봇·바이오주 약세로 1.08% 내린 732.52에 마감했다. 오늘은 간밤 미국 반도체 급등이 호재지만, 어제까지 SK하이닉스의 20조 원 규모 자사주 매입이 끝나 오늘부터는 그만큼의 '고정 매수'가 사라진다는 점도 함께 봐야 한다.",
+  "macro": "원/달러 환율은 16일 오후 3시 30분 기준 ==1,350.0원으로 5.6원 올라==(원화 약세) 한 달여 만에 1,350원대로 올라섰다. 달러인덱스가 106선을 넘어 약 1년 9개월 만의 최고 수준이 됐고, 외국인 주식 매도로 달러 수요가 늘어난 탓이다. 미 10년물 국채 금리는 연준 인사들의 매파적 발언 속에 ==약 4.9%로 상승==했다. 국제유가는 미국 원유 재고가 예상(증가)과 달리 210만 배럴 줄었고, 중동 해역의 유조선 공격 소식까지 겹쳐 ==WTI가 2.97% 오른 배럴당 78.34달러, 브렌트유가 3.62% 오른 86.18달러==로 마감했다. 미국 11월 소매판매는 전월과 같아(0.0%) 예상에 부합했지만, 12월 서비스업 체감 지표(PMI)는 예상보다 크게 낮아 경기 둔화 신호도 함께 나왔다.",
+  "top_news": [
+    {
+      "title": "미·중 '반도체 협력' 신호에 ==반도체지수 약 6% 급등==",
+      "impact": "중국 측 발표에 따르면 트럼프 대통령이 시진핑 주석에게 반도체 수출 확대 가능성을 언급했고, 일부 외신은 엔비디아 H200급까지는 중국 판매가 허용될 것이라는 미국 재무장관 발언도 전했다. 다만 ==미국 백악관의 공식 설명은 아직 없어== 기대만으로 오른 측면이 크다. 국내 반도체주에는 단기 호재지만, 세부 내용이 확인될 때까지 변동성이 클 수 있다."
+    },
+    {
+      "title": "마이크론, ==애플과 약 85억 달러 메모리 계약==…실적 발표 하루 앞두고 상승",
+      "impact": "마이크론은 애플의 통신 칩(5G 모뎀)용 메모리를 공급하는 대형 계약을 발표해 샌디스크·웨스턴디지털 등 메모리주를 함께 끌어올렸다. 마이크론은 메모리 시장의 '풍향계'라서, ==한국 시간 18일 오전 실적 발표== 내용이 삼성전자·SK하이닉스 주가에도 바로 영향을 준다."
+    },
+    {
+      "title": "외국인 ==9거래일 연속 순매도==, 환율 1,350원대 재진입",
+      "impact": "코스피가 반등했지만 외국인은 여전히 주식을 팔았고, 달러 강세까지 겹치며 원화 가치가 떨어졌다. 환율이 오르면 외국인 입장에서는 한국 주식의 달러 환산 가치가 줄어 매도가 더 나올 수 있다. 증권가에서도 어제 반등을 ==추세 전환보다는 '기술적 되돌림'==으로 보는 신중론이 우세하다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "자사주 매입",
+      "desc": "회사가 ==자기 회사 주식을 시장에서 직접 사들이는 것==이다. 시장에 도는 주식 수가 줄어 주당 가치가 높아지고, 꾸준한 매수세가 주가를 받쳐 준다. 반대로 매입 프로그램이 끝나면 그 '든든한 구매자'가 사라지는 셈이라 수급이 약해질 수 있다."
+    },
+    {
+      "term": "매파 / 비둘기파",
+      "desc": "중앙은행 사람들의 성향을 새에 빗댄 말이다. ==매파는 물가를 잡기 위해 금리를 올리자는 쪽==, 비둘기파는 경기를 살리기 위해 금리를 낮추자는 쪽이다. 매파 발언이 나오면 보통 금리와 달러가 오르고 주식에는 부담이 된다."
+    },
+    {
+      "term": "달러인덱스",
+      "desc": "유로·엔·파운드 등 주요 6개 통화와 비교해 ==달러가 얼마나 강한지 보여 주는 점수==다. 숫자가 오르면 달러가 강해졌다는 뜻이고, 이때는 원화 같은 다른 나라 돈의 가치가 상대적으로 떨어져 원/달러 환율이 오르기 쉽다."
+    },
+    {
+      "term": "원유 재고 (EIA 보고서)",
+      "desc": "미국 에너지정보청(EIA)이 매주 발표하는 ==미국 창고에 쌓인 원유 양==이다. 재고가 줄면 '쓰는 양이 많거나 공급이 빠듯하다'는 뜻이라 유가가 오르고, 재고가 늘면 유가가 내리는 경향이 있다."
+    },
+    {
+      "term": "필라델피아 반도체지수 (SOX)",
+      "desc": "엔비디아·마이크론·AMD 등 미국에 상장된 ==대표 반도체 기업 30곳의 주가를 묶은 지수==다. 한국 반도체주와 함께 움직이는 경우가 많아, 국내 투자자들이 아침마다 확인하는 지표다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "time": "09:00",
+      "item": "코스피 개장 — 미국 반도체 급등 효과와 ==SK하이닉스 자사주 매입 종료 후 수급== 확인"
+    },
+    {
+      "time": "21:00",
+      "item": "영국 중앙은행(BoE) 기준금리 결정"
+    },
+    {
+      "time": "22:15",
+      "item": "==유럽중앙은행(ECB) 기준금리 결정== (금리 인상 여부 주목, 22:45 라가르드 총재 기자회견)"
+    },
+    {
+      "time": "22:30",
+      "item": "미국 주간 신규 실업수당 청구건수, 12월 필라델피아 연은 제조업지수, 11월 주택착공"
+    },
+    {
+      "time": "18일 06:30",
+      "item": "==마이크론 실적 발표== (미국 장 마감 후) — 나이키 실적도 같은 날 장 마감 후 발표"
+    },
+    {
+      "time": "18일 12:00경",
+      "item": "일본은행(BOJ) 기준금리 결정 (내일)"
+    }
+  ],
+  "sources": [
+    {
+      "t": "Market Review: December 16, 2026 - Investrade",
+      "u": "https://investrade.com/market-review-december-16-2026"
+    },
+    {
+      "t": "All three major U.S. stock indices rose, with the Nasdaq up 1.48% - ChainCatcher",
+      "u": "https://www.chaincatcher.com/en/article/2313568"
+    },
+    {
+      "t": "Stock market today: Chip stocks jump 4%, but Nvidia has given back nearly all its gain",
+      "u": "https://thecompanychronicle.com/story/stock-market-today-chip-stocks-jump-4-percent-nvidia-fades-december-16-2026"
+    },
+    {
+      "t": "Why Are AI Chip Stocks Rising Today? - Stocks Down Under",
+      "u": "https://stocksdownunder.com/why-are-ai-chip-stocks-rising-today/"
+    },
+    {
+      "t": "Stock market today (Dec 16) - Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+    },
+    {
+      "t": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - AOL/Reuters",
+      "u": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
+    },
+    {
+      "t": "WTI and Brent Rally as EIA Reports 2.1 Million Barrel Crude Inventory Draw - FinScans",
+      "u": "https://finscans.com/news/2026/12/16/wti-and-brent-rally-as-eia-reports-21-million-barrel-crude"
+    },
+    {
+      "t": "US 10-Year Yield - Trading Economics",
+      "u": "https://tradingeconomics.com/united-states/government-bond-yield/news/512804"
+    },
+    {
+      "t": "Nikkei 225 - Trading Economics",
+      "u": "https://tradingeconomics.com/japan/stock-market/news/512876"
+    },
+    {
+      "t": "코스피, 간신히 반등해 5천 선 사수 마감…코스닥 1% 하락 - SBS",
+      "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896167"
+    },
+    {
+      "t": "하락 출발한 코스피, 강보합 마감하며 '오천피' 간신히 사수 - 아시아경제",
+      "u": "https://view.asiae.co.kr/article/2026121615475930670"
+    },
+    {
+      "t": "[마감 시황] 코스피, 장중 4,860선 붕괴 위기 딛고 '5천피' 사수 - 비즈니스코리아",
+      "u": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283936"
+    },
+    {
+      "t": "December 14–18 Economic Calendar - StockHub",
+      "u": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+    },
+    {
+      "t": "Newsquawk Weekly Economic Release 13-18th December 2026",
+      "u": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "t": "[12월 3주차] 환율(FX) 전망 - KB Think",
+      "u": "https://kbthink.com/investment/deepdive/weekly/261214-4.html"
+    }
+  ]
+}
