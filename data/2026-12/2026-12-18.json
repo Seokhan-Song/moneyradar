@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-18",
+  "weekday": "금",
+  "mood": "up",
+  "headline": "'AI 반도체 대반등'과 '마이크론의 숙제': 엔비디아가 약 11% 급등하며 ==나스닥이 4.14% 뛰었고==, 코스피도 반도체 덕에 ==5,153.66(+2.26%)==으로 올랐다. 하지만 기대를 모았던 마이크론은 사상 최대 실적에도 ==시간외 거래에서 4~5% 하락==해, 오늘 삼성전자·SK하이닉스의 반응과 낮 12시 전후 일본은행 금리 결정이 분위기를 가를 열쇠",
+  "us_market": "17일(미국 시간) 뉴욕증시는 이틀 연속 크게 올랐다. ==다우는 1,057포인트(2.21%) 오른 48,973.80, S&P500은 3.19% 오른 7,196.60, 나스닥은 4.14% 오른 24,420.20==으로 마감했다. S&P500의 하루 상승폭은 올해 두 번째로 컸지만, 최고점보다는 아직 8%가량 낮은 수준이다. 주인공은 엔비디아였다. AI 기업 앤트로픽이 엔비디아 칩을 사기 위해 약 170억 달러 자금 조달을 논의 중이라는 보도에 ==엔비디아가 약 11%, AMD가 약 10%== 올랐고, 마이크로소프트·알파벳·메타도 4% 안팎 상승했다. 장 마감 뒤 나온 마이크론 실적은 매출·이익·다음 분기 전망이 모두 예상을 넘었지만, 이틀간 약 16% 오른 뒤라 주가는 시간외에서 4~5% 밀렸다. 일본 닛케이225도 반도체주 반등에 ==2.99% 오른 59,765.96==으로 마감했다.",
+  "kr_market": "어제(17일) 코스피는 ==113.97포인트(2.26%) 오른 5,153.66==으로 마감해 이틀 연속 상승했다. 미국 반도체 급등 효과로 삼성전자가 2.87%(179,000원), SK하이닉스가 4.08%(1,224,000원) 올랐고, 한미반도체·HD현대일렉트릭 등 반도체·전력 설비주도 강세였다. 기관이 약 8,370억 원어치를 사들인 반면 ==외국인은 약 4,830억 원을 팔아 10거래일 연속 순매도==했다. 코스닥은 1.49% 오른 743.46에 마감했다. 오늘은 간밤 나스닥 4% 급등이 호재지만, ==마이크론의 시간외 하락==이 국내 메모리 반도체주에 어떻게 반영될지가 관건이다. 낮 12시 전후로 나올 일본은행 금리 결정도 환율과 외국인 수급에 영향을 줄 수 있다.",
+  "macro": "원/달러 환율은 17일 오후 3시 30분 기준 ==1,344.8원으로 5.2원 내렸다==(원화 강세). 코스피 반등과 달러 약세가 함께 작용했다. 국제유가는 이란이 페르시아만·호르무즈 해협 일대에서 유조선 공격을 늘렸다는 소식에 ==WTI가 약 3.7% 오른 배럴당 81.22달러, 브렌트유가 89.33달러==로 마감해 이틀 연속 급등했다. 유가가 오르면 물가 걱정이 커지기 때문에 미 10년물 국채 금리는 ==장중 약 4.97%까지 올라 5%에 바짝 다가섰다==(종가는 확인 불가). 미국 신규 실업수당 청구건수는 18만 1천 건으로 1969년 이후 가장 낮아 고용은 탄탄했지만, 주택착공과 건축허가는 7~8% 줄어 높은 금리의 부담도 드러났다. 유럽중앙은행(ECB)은 예금금리를 2.75%로 0.25%포인트 올렸고, 영국 중앙은행은 시장의 인상 예상과 달리 4%로 동결했다.",
+  "top_news": [
+    {
+      "title": "엔비디아 약 11% 급등…==반도체주 2거래일 상승폭, 2025년 4월 이후 최대==",
+      "impact": "앤트로픽의 대규모 칩 구매 논의 보도와 미·중 반도체 수출 완화 기대가 겹쳤다. 다만 미국 재무장관은 '당분간 H200보다 앞선 칩은 중국에 팔지 않겠다'고 선을 그었고, 엔비디아는 여전히 10월 고점보다 크게 낮다. 국내 반도체주에는 호재지만, ==이틀 만의 급등이라 되돌림(차익 실현)도 나올 수 있다==."
+    },
+    {
+      "title": "마이크론 ==사상 최대 매출 636억 달러==…그런데 주가는 시간외 하락",
+      "impact": "매출(636.1억 달러)과 주당순이익(39.93달러)이 시장 예상을 넘었고, 다음 분기 매출 전망도 680억 달러로 예상보다 높았다. 자사주 매입 한도도 360억 달러 늘렸다. 그런데도 주가가 4~5% 내린 것은 실적 발표 전에 이미 기대가 많이 반영됐기 때문으로 보인다. ==삼성전자·SK하이닉스는 오늘 이 반응을 그대로 이어받을 가능성==이 있어 개장 직후 흐름이 중요하다."
+    },
+    {
+      "title": "이란 유조선 공격 확대에 ==브렌트유 89달러 돌파==",
+      "impact": "중동 해역의 원유 운송이 위협받으면서 유가가 이틀 연속 3%대 올랐다. 원유를 대부분 수입하는 한국에는 물가·무역수지 부담이 되고, 미국 금리를 끌어올려 기술주에도 부담이 될 수 있다. 반면 정유·에너지주에는 상대적으로 유리하다. ==유가가 90달러를 넘는지==가 다음 관심사다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "가이던스 (실적 전망)",
+      "desc": "회사가 직접 밝히는 ==다음 분기 매출·이익 예상치==다. 투자자들은 지난 성적표보다 이 '앞으로의 예고'를 더 중요하게 본다. 마이크론처럼 가이던스가 시장 예상보다 높으면 보통 호재로 받아들여진다."
+    },
+    {
+      "term": "소문에 사서 뉴스에 판다",
+      "desc": "좋은 소식이 나오기 전에 기대감으로 주가가 미리 올랐다가, ==막상 소식이 발표되면 오히려 주가가 떨어지는 현상==을 말한다. 이미 오른 만큼 이익을 챙기려는 매도가 나오기 때문이다. 어젯밤 마이크론이 대표적인 예다."
+    },
+    {
+      "term": "신규 실업수당 청구건수",
+      "desc": "미국에서 ==일주일 동안 새로 실업급여를 신청한 사람 수==다. 숫자가 적을수록 일자리를 잃는 사람이 적다는 뜻이라 고용이 튼튼하다는 신호다. 다만 고용이 너무 좋으면 중앙은행이 금리를 내리기 어려워진다."
+    },
+    {
+      "term": "일본은행 금리 인상과 엔화",
+      "desc": "일본은 오랫동안 금리를 0% 근처로 유지했는데, 물가가 오르자 조금씩 올리고 있다. ==일본 금리가 오르면 보통 엔화 가치가 올라가고==, 싼 엔화를 빌려 다른 나라에 투자하던 돈이 되돌아갈 수 있어 세계 증시가 흔들리기도 한다."
+    },
+    {
+      "term": "트리플 위칭 (옵션 만기일)",
+      "desc": "주가지수 선물·옵션, 개별 주식 옵션 등 ==여러 파생상품의 만기가 한날에 겹치는 날==이다. 마녀(witch)가 날뛰듯 장 막판 주가가 크게 출렁일 수 있다는 뜻에서 이런 이름이 붙었다. 미국은 3·6·9·12월 셋째 금요일이다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "time": "08:30",
+      "item": "일본 11월 소비자물가(CPI) 발표 (근원 물가 예상 전년 대비 2.6%)"
+    },
+    {
+      "time": "09:00",
+      "item": "코스피 개장 — ==마이크론 시간외 하락이 삼성전자·SK하이닉스에 미치는 영향==과 외국인 11거래일째 매도 여부"
+    },
+    {
+      "time": "11:30~12:30경",
+      "item": "==일본은행(BOJ) 기준금리 결정== (1.25% → 1.50% 인상 예상)"
+    },
+    {
+      "time": "15:30",
+      "item": "우에다 가즈오 일본은행 총재 기자회견 — 추가 인상 힌트와 엔화 움직임"
+    },
+    {
+      "time": "밤(미국 장중)",
+      "item": "==미국 분기 옵션 만기(트리플 위칭)== — 장 막판 변동성 확대 가능"
+    }
+  ],
+  "sources": [
+    {
+      "t": "[뉴욕증시 마감] 엔비디아 11%·AMD 10%↑…나스닥 4.1% 상승 - 블록미디어",
+      "u": "https://www.blockmedia.co.kr/archives/1180837"
+    },
+    {
+      "t": "뉴욕증시...엔비디아 12% 급등·다우 1000포인트 상승 - 파이낸셜뉴스",
+      "u": "https://www.fnnews.com/news/202612180616346278"
+    },
+    {
+      "t": "Stock Market Today: December 17, 2026 - TheStreet Pro",
+      "u": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+    },
+    {
+      "t": "Chipmakers Drive S&P 500 Rally of Nearly 3% as Bond Yields Rise - Financial Markets",
+      "u": "https://www.financialmarkets.com/article/chipmakers-drive-sp-500-rally-of-nearly-3-as-bond-yields-rise"
+    },
+    {
+      "t": "Stock market today (Dec 17) - Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+      "t": "Micron Technology Reports Record Results for the First Quarter - StockTitan",
+      "u": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
+    },
+    {
+      "t": "Micron Stock Slips Despite Record Q1 Earnings - Benzinga",
+      "u": "https://www.benzinga.com/markets/earnings/26/12/64277691/micron-earnings-q1-fy2027"
+    },
+    {
+      "t": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback - BeInCrypto",
+      "u": "https://beincrypto.com/micron-earnings-record-36-billion-buyback/"
+    },
+    {
+      "t": "[속보] 마이크론, '전망 상회' 실적 발표...주가는 시간 외서 4% 반락 - 뉴스핌",
+      "u": "https://www.newspim.com/news/view/20261218000066"
+    },
+    {
+      "t": "기관 매수·반도체 강세에 코스피 2.26%↑…5150선 마감 - 한국경제",
+      "u": "https://www.hankyung.com/article/2026121767316"
+    },
+    {
+      "t": "기관 8300억 넘게 담았다…코스피, 2.3% 상승한 5150선 마감 - 디지털데일리",
+      "u": "https://www.ddaily.co.kr/page/view/2026121716390548838"
+    },
+    {
+      "t": "[MD증시] 외국인 10일째 팔았는데…'삼전닉스' 뛰자 코스피 5100선 회복 - 마이데일리",
+      "u": "https://www.mydaily.co.kr/page/view/2026121716015644720"
+    },
+    {
+      "t": "국제유가, 이란 유조선 공격 심화에 3.7% 상승 - 스톡플러스",
+      "u": "https://newsroom.stockplus.com/breaking-news/48333"
+    },
+    {
+      "t": "Nikkei 225 Closes 2.99% Higher at 59,765.96 on AI Rally - ad-hoc-news",
+      "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-99-prozent-higher-at-59-765-96-on-ai-rally/70683505"
+    },
+    {
+      "t": "Nikkei Surges 1,732 Yen on Thursday as Chip Stocks Rally - News On Japan",
+      "u": "https://newsonjapan.com/article/151764.php"
+    },
+    {
+      "t": "Economic calendar in Asia December 18, 2026 - investingLive",
+      "u": "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/"
+    },
+    {
+      "t": "BoJ Interest Rate Decision: A Hike to 1.50% on 18 Dec? - TIOmarkets",
+      "u": "https://tiomarkets.com/article/boj-interest-rate-decision-december-2026-preview"
+    }
+  ]
+}
