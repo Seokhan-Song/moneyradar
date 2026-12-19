@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-20",
+  "weekday": "일",
+  "mood": "closed",
+  "closedNote": "주말 휴장",
+  "headline": "증시는 쉬어도 뉴스는 쉬지 않은 주말: ==호르무즈 해협에서 '유조선 4척 화재' 주장==이 나오고, 중국 빅테크가 한국산 메모리 주문을 줄이려 한다는 보도까지 겹쳤다. 미국 기술주가 반등한 좋은 분위기가 이어질지는 ==23일 밤 미국 PCE 물가==가 가른다",
+  "us_market": "주말이라 새로 열린 장은 없다. 직전 거래일인 18일(금, 미국 시간) 뉴욕증시는 사흘 연속 올라 ==다우 49,574.63(+1.23%), S&P500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%)==로 끝났다. 한 주로 보면 나스닥 5.5%, S&P500 3.3%, 다우 1.2% 상승이고, 필라델피아 반도체지수는 ==한 주 동안 11.2% 뛰었다==. 다만 주 초반 크게 떨어졌다가 되돌린 성격이 강해, 로이터에 따르면 S&P500은 아직 10월 6일 최고점보다 약 8% 낮고 12월까지 넉 달 연속 하락할 가능성도 남아 있다. 18일 일본 닛케이225는 1.20% 오른 60,482.35였다. 이번 주 미국 증시는 24일 일찍 문을 닫고 25일은 성탄절로 쉰다. 온전히 거래하는 날이 사흘뿐이라 거래량이 줄면 작은 뉴스에도 주가가 크게 움직일 수 있다.",
+  "kr_market": "오늘은 일요일이라 국내 증시는 쉰다. 직전 거래일인 18일(금) 코스피는 ==5,150.48(-0.06%), 코스닥은 746.92(+0.47%)==였고, 코스피는 한 주 동안 1.70% 올랐다. 외국인은 11거래일 연속 팔았으며 10~16일에만 약 7조 8,700억 원어치를 순매도했다. NH투자증권은 이번 주 코스피 범위를 4,800~5,800으로 넓게 봤는데, 그만큼 방향을 장담하기 어렵다는 뜻으로 읽을 수 있다. 어제 열린 한미 정상회담에서는 군함을 포함한 ==조선 협력에 속도를 내자는 데 뜻을 모았지만==, 공개된 내용에 구체적인 계약이나 금액은 없었고 트럼프 대통령은 무역적자와 주한미군 비용 문제를 꺼냈다. 이미 많이 오른 조선·원전주는 기대가 현실이 됐는지 따져 보는 과정을 거칠 수 있다. 내일(21일) 장에서는 미국 반도체주 반등이 호재, 중국의 메모리 주문 축소 보도와 중동 불안이 부담이다.",
+  "macro": "원/달러 환율은 18일 낮 거래에서 1,338.1원까지 내렸다가, 이어진 야간거래에서는 ==5.4원 오른 1,343.50원==으로 마감했다. 달러의 힘을 보여 주는 달러인덱스가 106을 넘어 8주 연속 올랐기 때문에 원화 강세가 이어진다고 단정하기는 이르다. 국제유가는 18일 ==브렌트유 약 90달러, WTI 81.25달러==로 한 주 동안 5% 넘게 올랐다. 주말에는 원유 거래가 쉬므로 호르무즈 소식은 내일 아침 유가에 처음 반영된다. 미 10년물 국채 금리는 18일 4.98~4.99%로 일주일 전 약 4.88%보다 높아졌고, 시장은 미국이 ==내년 1월에 금리를 또 올릴 확률을 약 85%==로 본다. 유가와 금리가 함께 오르면 물가와 이자 부담이 같이 커져 주식에는 불리하다. 주말에도 거래되는 비트코인은 19일 밤 약 47,200달러로 하루 새 7%가량 올랐지만, 30일 전보다는 여전히 약 26% 낮다.",
+  "top_news": [
+    {
+      "title": "알리바바·바이트댄스·텐센트, ==삼성전자·SK하이닉스 메모리 구매량 축소 추진== 보도",
+      "impact": "미국 매체 디인포메이션이 협상 관계자들을 인용해 전한 내용으로, 일부 기업은 가격 인하도 요구한 것으로 알려졌다. 미국이 중국으로 가는 AI 칩을 막자 그 칩과 짝을 이루는 메모리도 덜 필요해졌고, 중국산 메모리가 늘어 현지 가격이 내린 것이 배경으로 꼽힌다. 사실이라면 두 회사에 부담이지만 ==기업들이 확인한 내용은 아니며==, 미리 낸 돈이 있어 실제로 계약을 바꿀지는 불투명하다. 줄어든 물량을 미국 고객이 채워 줄 수 있다는 분석도 있다."
+    },
+    {
+      "title": "이란 혁명수비대 \"호르무즈에서 ==유조선 4척 불탔다==\"",
+      "impact": "19일(현지) 이란 측은 배끼리 원유를 옮겨 싣던 유조선들이 폭발해 불이 났다고 주장했다. 로이터는 이 내용을 ==곧바로 확인할 수 없었다==고 밝혔다. 호르무즈는 중동 원유가 바깥으로 나가는 길목이라 배가 다니기 어려워지면 유가가 뛸 수 있다. 원유를 거의 전부 수입하는 한국은 기름값과 물가가 오르고 환율에도 부담이 생긴다. 항공·화학처럼 기름을 많이 쓰는 업종에는 나쁘고, 정유·에너지 업종에는 상대적으로 유리한 소식이다."
+    },
+    {
+      "title": "앤트로픽 ==시가총액 2조 달러 돌파==, 21일 나스닥100 편입",
+      "impact": "AI 기업 앤트로픽이 18일 12.8% 올라 155.07달러로 마감했고, 시가총액은 약 2조 1천억 달러로 세계 7위가 됐다. 나스닥100에 들어가면 이 지수를 따라 하는 펀드들이 주식을 사야 해서 기대가 미리 반영됐다. 앤트로픽이 ==약 170억 달러어치 엔비디아 칩을 사려고 돈을 빌리는 협의를 하고 있다==는 보도는 17일 엔비디아가 11.8% 뛰는 계기가 됐다. 다만 아직 협의 단계이고, 빌린 돈으로 AI 투자를 늘리는 구조라 나중에 돈을 벌어 갚을 수 있는지가 숙제다. (참고: 이 글을 정리한 AI '클로드'는 앤트로픽이 만든 서비스다.)"
+    }
+  ],
+  "concepts": [
+    {
+      "term": "호르무즈 해협",
+      "desc": "페르시아만과 바깥 바다를 잇는 좁은 바닷길이다. ==사우디·이라크 등 중동 산유국의 원유가 배로 나가는 핵심 길목==이라, 이곳이 위험해지면 실제로 기름이 모자라기 전부터 걱정만으로도 유가가 오른다."
+    },
+    {
+      "term": "장기공급계약",
+      "desc": "몇 년 동안 정해진 양을 사고팔기로 미리 약속하는 계약이다. 파는 쪽은 ==매출이 안정되고==, 사는 쪽은 물건이 모자랄 걱정을 던다. 하지만 시장 가격이 크게 내리면 사는 쪽이 조건을 바꾸자고 할 수 있다."
+    },
+    {
+      "term": "지수 편입과 패시브 자금",
+      "desc": "나스닥100 같은 지수를 그대로 따라 투자하는 돈을 패시브 자금이라고 한다. 새 기업이 지수에 들어오면 ==펀드들이 그 주식을 의무적으로 사야 해서== 수요가 생긴다. 다만 기대가 미리 주가에 반영돼 편입 뒤에 오히려 내리는 경우도 있다."
+    },
+    {
+      "term": "산타랠리",
+      "desc": "==한 해의 마지막 5거래일과 새해 첫 2거래일에 주가가 오르는 경향==을 말한다. 1950년 이후 S&P500은 이 기간에 평균 1.2% 올랐다고 한다. 과거의 평균일 뿐 매년 오른다는 보장은 없다."
+    },
+    {
+      "term": "근원 물가",
+      "desc": "가격이 자주 출렁이는 ==식품과 에너지를 뺀 물가==다. 요즘처럼 유가가 전쟁 때문에 크게 움직일 때, 물가의 진짜 흐름을 보려고 전체 물가와 함께 확인한다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "item": "오늘(일)은 한국·미국 증시 모두 휴장, 확인된 주요 경제지표 발표 없음. 호르무즈 유조선 화재의 사실 여부와 추가 소식 확인"
+    },
+    {
+      "time": "21일(월) 오전",
+      "item": "==한국 12월 1~20일 수출 발표== (앞서 1~10일 반도체 수출은 1년 전보다 약 244% 증가), 중국 대출우대금리(LPR) 결정(동결 예상)"
+    },
+    {
+      "time": "21일(월) 09:00",
+      "item": "코스피 개장: 외국인이 12거래일째 팔지, 정상회담 뒤 조선주와 메모리 반도체주 반응. 밤에는 앤트로픽이 나스닥100에 편입된 뒤 첫 거래"
+    },
+    {
+      "time": "23일(수) 00:00",
+      "item": "미국 12월 소비자신뢰지수(콘퍼런스보드) 발표. 같은 날 한국은행 금융안정보고서 공개 예정"
+    },
+    {
+      "time": "23일(수) 22:30",
+      "item": "==미국 11월 PCE 물가== (예상: 전년 대비 3.7%, 근원 3.3%), 3분기 GDP 확정치, 11월 내구재 주문 발표"
+    },
+    {
+      "time": "24~25일",
+      "item": "미국 증시 24일 조기 폐장(한국 시간 25일 03:00), 25일(금) 성탄절 한국·미국 증시 휴장"
+    }
+  ],
+  "sources": [
+    {
+      "t": "뉴욕증시 급반등·달러 8주 연속 상승 - 더페어",
+      "u": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98216"
+    },
+    {
+      "t": "앤트로픽 시총 세계 7위로…AI 낙관론에 기술주 '들썩' - 한국경제TV",
+      "u": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190019"
+    },
+    {
+      "t": "AI 훈풍에 나스닥 주간 5.5%↑…앤트로픽 시총 2조달러 - 산경투데이",
+      "u": "https://www.sankyungtoday.com/news/articleView.html?idxno=64913"
+    },
+    {
+      "t": "Wall St Week Ahead: Inflation data headlines holiday-shortened week - Reuters(Kitco)",
+      "u": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+    },
+    {
+      "t": "Weekly Trader's Outlook - Charles Schwab",
+      "u": "https://www.schwab.com/learn/story/weekly-traders-outlook"
+    },
+    {
+      "t": "Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance",
+      "u": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html"
+    },
+    {
+      "t": "Saturday Review: The Week Washington and Bonds Set AI's Limits - FinancialMarkets.com",
+      "u": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890"
+    },
+    {
+      "t": "日금리 31년래 최고에도 시장 '담담'…증시 6만선 탈환 - 파이낸셜뉴스",
+      "u": "https://www.fnnews.com/news/202612181610567954"
+    },
+    {
+      "t": "美 AI 칩 제재 여파에 中 빅테크, 삼전닉스 메모리 계약 물량 축소하나 - 뉴데일리",
+      "u": "https://biz.newdaily.co.kr/site/data/html/2026/12/19/2026121950013.html"
+    },
+    {
+      "t": "Alibaba, ByteDance and Tencent Reportedly Seek Smaller Memory Chip Deals - Let's Data Science",
+      "u": "https://letsdatascience.com/news/alibaba-bytedance-and-tencent-reportedly-seek-smaller-memory-6dfdad5f"
+    },
+    {
+      "t": "Four tankers on fire in Strait of Hormuz, Iran state media says - Reuters(Al Arabiya)",
+      "u": "https://english.alarabiya.net/News/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+    },
+    {
+      "t": "Iran targets ship-to-ship transfers - Al Jazeera",
+      "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+    },
+    {
+      "t": "Oil prices post 5 per cent weekly gain - The National",
+      "u": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+    },
+    {
+      "t": "李, 트럼프에 핵잠·원자력 협의 가속하자…조선 협력 재확인 - 한국경제",
+      "u": "https://www.hankyung.com/article/2026121902487"
+    },
+    {
+      "t": "한미 정상, 핵잠·원자력 협의 가속 합의…조선 협력도 확대 - 하나뉴스",
+      "u": "https://www.hananews.co.kr/news/articleView.html?idxno=189624"
+    },
+    {
+      "t": "코스피 주간 1.7% 올라 5,150선…외국인 11거래일 연속 '팔자' - 공감신문",
+      "u": "https://www.gokorea.kr/news/articleView.html?idxno=889843"
+    },
+    {
+      "t": "[주간증시전망] 美 PCE 물가·의회 휴회 주목 - 이투데이",
+      "u": "https://www.etoday.co.kr/news/view/2662881"
+    },
+    {
+      "t": "코스피, 성탄절 앞 나흘 장…미국 PCE 물가가 방향 가른다 - 마켓잉크",
+      "u": "https://www.market-ink.co.kr/news/articleView.html?idxno=17201"
+    },
+    {
+      "t": "달러-원 환율 1,343.50원으로 야간거래 마감 - 연합인포맥스(KB의 생각)",
+      "u": "https://kbthink.com/news-list/view.html?newsId=20261219070102245"
+    },
+    {
+      "t": "Bitcoin Price $47,255: 7% Saturday Jump - FinanceFeeds",
+      "u": "https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/"
+    },
+    {
+      "t": "Release Schedule - 미국 상무부 경제분석국(BEA)",
+      "u": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "t": "주간 주요 일정 2026년 12월 21~24일 - StockNow",
+      "u": "https://stocknow.ai/ko/breaking-news/fod756miwbp3oc4dvccvgukm/%EC%A3%BC%EA%B0%84-%EC%A3%BC%EC%9A%94-%EC%9D%BC%EC%A0%95-2026%EB%85%84-12%EC%9B%94-21-24%EC%9D%BC-%EB%AF%B8%EA%B5%AD-pce-%EC%A4%91%EA%B5%AD-lpr-%EB%8F%84%EC%BF%84-cpi-rba-%EB%B0%8F-boc-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%93%B1"
+    }
+  ]
+}
