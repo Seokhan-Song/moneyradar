@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-25",
+  "weekday": "금",
+  "mood": "closed",
+  "closedNote": "성탄절 휴장 (한국·미국 모두)",
+  "headline": "미중 무역 휴전 연장 덕분에 성탄 전야 뉴욕증시는 ==3대 지수가 모두 오르며 '산타 랠리'== 분위기를 이어 갔다. 다만 ==트럼프 대통령이 AI 반도체 수출 통제 법안에 서명하겠다==고 밝히면서 반도체주는 힘이 빠졌다. 오늘은 한국·미국 증시가 모두 쉬고, 28일(월)에 다시 문을 연다",
+  "us_market": "간밤(24일, 미국 시간) 뉴욕증시는 오후 1시에 일찍 문을 닫는 짧은 거래 속에서 이틀 연속 올랐다. ==다우 50,539.15(+0.86%), S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%)==로 마감해 세 지수 모두 몇 주 만의 최고치를 기록했다. 하루 전 발표된 미중 무역 휴전 6개월 연장이 투자 심리를 받쳐 줬고, S&P500은 최근 6거래일 동안 6% 넘게 올라 성탄 전 상승폭으로는 기록적인 수준이라는 집계도 나왔다. 반면 장중 트럼프 대통령이 반도체 수출 통제 법안에 서명하겠다고 밝히자 ==필라델피아 반도체지수는 0.90% 하락==했고 AMD·어플라이드머티리얼즈·ASML 등 장비·설계주가 1% 넘게 빠졌다. 엔비디아는 0.7% 오르며 버텼다. 일본 닛케이225는 기술주와 닛산의 제휴 기대(+12.8%)에 힘입어 ==0.70% 오른 60,615.39==로 마감했다(일부 매체는 60,674.56으로 보도해 수치가 엇갈린다).",
+  "kr_market": "직전 거래일인 24일 코스피는 ==0.44% 오른 5,246.43==으로 마감해 이틀 연속 상승했다. 장 초반 1% 넘게 뛰며 5,297선까지 올랐지만 외국인과 개인이 팔면서 오름폭이 줄었다. 기관이 약 1조 5천억 원을 사들인 반면 ==외국인은 약 4천억 원을 순매도==해 하루 만에 다시 '팔자'로 돌아섰다. 삼성전자는 1.60% 올랐고 SK하이닉스는 0.08% 오르는 데 그쳤으며, CES 2027 기대감에 현대차(+3.16%)·현대모비스(+3.60%) 등 자동차주가 강했다. 코스닥은 0.45% 내린 737.23으로 마감했다. 오늘은 성탄절 휴장이며, 28일 개장 때는 ==반도체 수출 통제 법안 서명 소식이 삼성전자·SK하이닉스에 미칠 영향==을 먼저 살펴야 한다.",
+  "macro": "원/달러 환율은 24일 주간 거래에서 ==3.5원 내린 1,335.4원==에 마감했다. 무역 휴전 연장으로 위험 회피 심리가 누그러졌고, 연말을 맞은 수출기업들이 달러를 팔아 원화 값이 올랐다. 다만 연말 외국인 배당금 송금 수요가 환율을 다시 밀어 올릴 수 있다는 전망도 있다. 국제유가는 전날 3%대 급락 뒤 숨 고르기를 하며 ==브렌트유 배럴당 90달러 안팎, WTI 81달러 안팎==에서 거래됐다(24일 정산가는 확인 불가). 미 10년물 국채 금리는 ==5.03% 안팎으로 전날과 거의 같은 수준==을 유지했으며, 연휴 직전이라 거래가 한산했다.",
+  "top_news": [
+    {
+      "title": "트럼프 \"반도체 수출 통제 법안 ==서명하겠다, 거부권 없다==\"",
+      "impact": "트럼프 대통령은 NBC 인터뷰에서 문제가 많을 수 있는 법안이라면서도 서명하겠다고 말했다. 이 법안(수출통제현대화법)은 가장 강력한 AI 반도체를 중국에 팔지 못하게 하는 내용으로, 의회 상·하원을 이미 통과했다. 하루 전까지만 해도 서명을 망설이는 듯한 발언에 거부권 기대가 있었기 때문에, ==발표 직후 반도체주가 장중 저점까지 밀렸다==. 중국 매출 비중이 큰 미국 반도체 장비 기업은 물론, 28일 개장하는 국내 반도체주에도 부담이 될 수 있다."
+    },
+    {
+      "title": "무역 휴전 연장에 ==성탄 전 '산타 랠리'==…다우 이틀 연속 5만 선",
+      "impact": "미중 무역 휴전이 내년 7월 10일까지 늘어나면서 관세 전쟁이 다시 커질 걱정이 줄었다. 그 결과 3대 지수가 모두 올라 S&P500은 11월 중순 이후 최고 종가를 기록했고, 공포지수(VIX)는 14대로 내려갔다. 다만 S&P500은 여전히 ==10월 고점보다 약 5% 낮은== 수준이고, 연휴 기간이라 거래량이 적어 이 흐름이 계속될지는 지켜봐야 한다."
+    },
+    {
+      "title": "중국, 법안 서명 시 ==희토류 수출 통제 등 맞대응== 검토 보도",
+      "impact": "로이터 등은 중국이 법안이 서명되면 희토류 수출을 폭넓게 제한하는 등 보복 조치를 검토하고 있다고 전했다. 무역 휴전이 연장된 바로 다음 날 새로운 갈등의 불씨가 생긴 셈이다. 실제로 이날 미국 희토류 관련주는 장중 큰 폭으로 오르내렸다. 희토류는 반도체·전기차·방산에 꼭 필요한 소재라, ==중국의 대응 수위가 연말·연초 시장의 핵심 변수==가 될 수 있다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "산타 랠리",
+      "desc": "연말 성탄절 무렵부터 새해 초까지 주가가 오르는 경향을 부르는 말이다. 연말 보너스, 휴가로 인한 매도 감소, 새해 기대감 등이 이유로 꼽힌다. 다만 ==매년 반드시 일어나는 법칙은 아니므로== 이것만 믿고 투자하면 안 된다."
+    },
+    {
+      "term": "거부권(비토)",
+      "desc": "미국 의회가 통과시킨 법안을 대통령이 서명하지 않고 되돌려 보내는 권한이다. 대통령이 서명하면 법이 되고, 거부하면 의회가 ==3분의 2 찬성으로 다시 통과시켜야== 법이 된다. 이번 반도체 법안은 하원에서 반대 없이 통과돼 거부권을 써도 뒤집힐 가능성이 컸다."
+    },
+    {
+      "term": "필라델피아 반도체지수",
+      "desc": "엔비디아, AMD, 브로드컴, ASML 등 미국에 상장된 주요 반도체 기업 30곳의 주가를 묶어 만든 지수다. ==세계 반도체 업황의 온도계== 역할을 해서, 이 지수가 움직이면 삼성전자·SK하이닉스 주가도 영향을 받는 경우가 많다."
+    },
+    {
+      "term": "배당금 역송금",
+      "desc": "한국 기업 주식을 가진 외국인 투자자가 받은 배당금을 원화에서 달러로 바꿔 자기 나라로 보내는 것이다. 이때 ==달러를 사려는 수요가 늘어 환율이 오를 수== 있다. 배당이 몰리는 연말·연초나 봄철에 환율에 영향을 주곤 한다."
+    },
+    {
+      "term": "폐장일",
+      "desc": "그해 증시가 마지막으로 열리는 날이다. 국내 증시는 12월 31일에 쉬기 때문에 ==올해 폐장일은 30일(수)==이고, 새해 첫 거래일(개장일)에는 평소보다 늦게 문을 연다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "item": "오늘(25일) ==한국·미국 증시 성탄절 휴장==. 일본 도쿄 증시는 정상 거래"
+    },
+    {
+      "item": "트럼프 대통령의 ==반도체 수출 통제 법안 서명 시점==과 중국의 대응(희토류 등)"
+    },
+    {
+      "time": "28일 09:00",
+      "item": "코스피 재개장: 법안 서명 소식에 따른 반도체주 흐름과 외국인 수급"
+    },
+    {
+      "item": "30일(수) ==국내 증시 올해 마지막 거래일(폐장일)==, 31일은 휴장. 일본도 30일이 마지막 거래일"
+    },
+    {
+      "time": "31일 04:00",
+      "item": "미국 12월 FOMC 회의록 공개(현지 30일 오후 2시). 미국 증시는 31일 정상 거래, 1월 1일 휴장"
+    },
+    {
+      "time": "1월 8일 22:30",
+      "item": "미국 12월 고용보고서 발표"
+    }
+  ],
+  "sources": [
+    {
+      "t": "Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points (GSM Global News)",
+      "u": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+    },
+    {
+      "t": "Stocks end the Christmas Eve half-day higher: Dow gains 433 points on the China truce (The Company Chronicle)",
+      "u": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    },
+    {
+      "t": "Stock Market Today Live, December 24, 2026: US Stocks Close Higher on Christmas Eve (StockTitan)",
+      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+      "t": "미중 무역휴전 연장에 산타랠리 탄력…반도체만 울상[뉴욕마감] (서플)",
+      "u": "https://supple.kr/news/cmy1x254b5b73z2y9b11hwxsh"
+    },
+    {
+      "t": "S&P 500, chip stocks slip as Trump says he will sign chip export bill (Investing.com)",
+      "u": "https://ca.investing.com/news/stock-market-news/sp-500-chip-stocks-slip-as-trump-says-he-will-sign-chip-export-bill-5029128"
+    },
+    {
+      "t": "Trump says he'll sign sweeping AI chips export bill: Report (Yahoo Finance)",
+      "u": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+    },
+    {
+      "t": "Nikkei 225 Closes Higher at 60,615.39 on Tech Support (Ad-hoc-news)",
+      "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-higher-at-60-615-39-on-tech-support/70699178"
+    },
+    {
+      "t": "Asia Bought the Open and Faded by the Close (NERO)",
+      "u": "https://nerosignal.substack.com/p/asia-bought-the-open-and-faded-by"
+    },
+    {
+      "t": "Nikkei 225 rises on Christmas Eve as festive trading keeps volumes thin (Business Upturn)",
+      "u": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-on-christmas-eve-as-festive-trading-keeps-volumes-thin/"
+    },
+    {
+      "t": "“5300선 눈앞에서 밀렸다”…코스피, 외국인 매도에 5240선 마감 (디지털데일리)",
+      "u": "https://www.ddaily.co.kr/page/view/2026122417424269462"
+    },
+    {
+      "t": "코스피, 22.99P 오른 5246.43 마감(0.44%↑) (아시아경제)",
+      "u": "https://view.asiae.co.kr/article/2026122415394430666"
+    },
+    {
+      "t": "원·달러 환율, 3.5원 내린 1335.4원 마감(종합) (파이낸셜뉴스)",
+      "u": "https://www.fnnews.com/news/202612241552219593"
+    },
+    {
+      "t": "원·달러 환율, 3.5원 내린 1335.4원 마감(종합) (뉴시스)",
+      "u": "https://mobile.newsis.com/view/NISX20261224_0003923369"
+    },
+    {
+      "t": "Oil Prices Stabilize in Christmas Eve Trading After Sharp Selloff (EnergyNow)",
+      "u": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+    },
+    {
+      "t": "Morning Highlights: Brent Holds Above $90 Into Christmas (Cornerstone Futures)",
+      "u": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-holds-above-90-into-christmas-as-tanker-attacks-reach-the-transfer-hubs"
+    },
+    {
+      "t": "Can Oil Hold USD 80 as Iran Headlines Keep Brent Near USD 90? (Kalkine)",
+      "u": "https://kalkine.com/news/general-news/can-oil-hold-usd-80-as-iran-headlines-keep-brent-near-usd-90"
+    },
+    {
+      "t": "Crude Oil Extends Losses: WTI $80.68, Brent $90.14 (MQL5)",
+      "u": "https://www.mql5.com/en/blogs/post/786310"
+    },
+    {
+      "t": "Stock Market Holiday Hours for Christmas and New Year 2026 (Markets Unpacked)",
+      "u": "https://www.marketsunpacked.com/2026/12/market-hours-christmas-new-year-2026.html"
+    },
+    {
+      "t": "Stock Market Hours: Christmas & New Year's 2026 (TotalTrade)",
+      "u": "https://www.totaltrade.ai/en/blog/stock-market-christmas-new-year-2026"
+    }
+  ]
+}
