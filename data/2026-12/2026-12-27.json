@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-27",
+  "weekday": "일",
+  "mood": "closed",
+  "closedNote": "주말 휴장 (미국도 주말 휴장)",
+  "headline": "주말 사이 새 거래는 없었지만, ==AI 반도체 수출 통제 법안은 아직 트럼프 대통령 서명 전==이고 중국은 희토류 수출 금지까지 거론하며 맞불을 예고했다. 미·중은 무역 휴전을 ==2027년 7월 10일까지 연장==했지만 반도체 규제는 휴전 대상에서 빠졌다. 국내 증시는 내일(28일)부터 ==배당 막차·배당락·폐장==으로 이어지는 올해 마지막 3거래일에 들어간다",
+  "us_market": "미국 증시는 25일 성탄절 휴장에 이어 주말까지 쉬어, 마지막 거래일은 여전히 24일 조기 폐장 장이다. 그날 ==다우 50,539.15(+0.86%), S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%)==로 마감했고, 미 10년물 국채 금리는 5.04%였다. 다만 필라델피아 반도체지수는 0.90% 내려, 수출 통제 법안이 반도체 업종에 그림자를 드리웠다. 올해 기술주 흐름도 엇갈렸다. ==엔비디아는 올해 약 24% 하락==한 반면, AI 서버를 파는 델(+194%)·HPE(+112%)·시스코(+73%)는 크게 올라 'AI 칩보다 AI 장비를 판 회사가 이긴 해'가 됐다. 주말에도 거래되는 비트코인은 성탄절에 ==약 2주 만에 5만 달러를 다시 넘었지만==, 여전히 올해 들어 40% 넘게 빠진 상태다.",
+  "kr_market": "국내 증시는 주말이라 쉬고 28일(월) 다시 열린다. 직전 거래일인 24일 코스피는 ==5,246.43(+0.44%)==, 코스닥은 737.23(-0.45%)으로 마감했다. 이날 기관이 유가증권시장에서 약 1조 5천억 원어치를 사들인 반면 외국인은 약 4천억 원을 팔았고, 삼성전자(183,700원, +1.60%)와 SK하이닉스(1,178,000원, +0.08%)는 소폭 올랐다. 28일은 올해 배당을 받으려면 주식을 사야 하는 마지막 날이고, ==29일 배당락일에는 지수가 1% 안팎 밀릴 수 있다==는 분석이 나온다. 대신증권은 배당락 효과를 약 60포인트로 추정했지만, 이는 삼성전자 배당금 가정이 들어간 숫자라 확정이 아니다. ==30일이 올해 마지막 거래일==이며, 증권가는 5,300 아래에서 오르내리는 변동성 장세를 예상한다.",
+  "macro": "원/달러 환율은 24일 ==1,335.4원(-3.5원)==에 마감한 뒤 주말 동안 새 거래가 없다. 국제유가 역시 24일 ==브렌트유 90.80달러, WTI 80.93달러==가 마지막 종가로, 트럼프 대통령이 이란에 대한 추가 군사 행동 계획이 당장은 없다고 밝힌 뒤 이번 주 들어 상승세가 꺾였다. 미 10년물 국채 금리는 24일 ==5.04%==(미 재무부 자료 기준), 30년물은 5.43%로 높은 수준이다. 미국 11월 근원 PCE 물가가 3.4%로 3년 만에 가장 높게 나오면서, 시장은 연준이 1월에도 금리를 0.25%포인트 올릴 확률을 약 85%로 보고 있다. 금리가 높을수록 미래 이익을 앞당겨 평가받는 기술주에는 부담이 된다.",
+  "top_news": [
+    {
+      "title": "AI 반도체 수출 통제 법안, ==\"서명하겠다\"는 말만 있고 아직 서명 전==",
+      "impact": "상원·하원을 만장일치로 통과한 '수출통제 현대화법'은 엔비디아 블랙웰급 최고 사양 AI 칩의 중국 판매를 막고, 그보다 낮은 칩도 중국 판매량을 미국 내 판매량의 절반 이하로 묶는다. 동맹국(네덜란드·일본)에도 반도체 장비 수출을 같은 수준으로 조이라고 요구한다. 트럼프 대통령은 24일 \"서명하겠다\"고 했지만 27일 아침까지 ==실제 서명 보도는 확인되지 않았다==. 서명되면 엔비디아의 중국 매출과 ASML·도쿄일렉트론 같은 장비주에 부담이 될 수 있다."
+    },
+    {
+      "title": "중국, ==\"단호한 대응\"·희토류 수출 금지 검토==…미·중 휴전은 7월까지 연장",
+      "impact": "중국 상무부는 법안이 서명되면 반드시 맞대응하겠다고 경고했고, 로이터는 중국이 희토류 수출 제한이나 전면 금지를 검토 중이라고 전했다. 희토류는 전기차 모터·반도체 장비 등에 꼭 필요한 원료다. 한편 미·중은 23일 관세 휴전을 ==6개월 연장(2027년 7월 10일까지)==했는데, 미국 측은 수출 통제는 이 합의에 포함되지 않는다고 밝혔다. 관세 충돌은 잠시 미뤘지만 기술 분야 충돌은 계속된다는 뜻이다."
+    },
+    {
+      "title": "삼성·SK 중국 공장은 예외 가능성…==국내 소부장 기업은 긴장==",
+      "impact": "법안에는 이미 중국에 공장을 가진 외국 기업은 일부 장비 규제에서 빼 주는 조항이 있어, 삼성전자·SK하이닉스 중국 공장은 예외가 될 것으로 보인다. 오히려 중국 메모리 경쟁사의 증설이 늦어지는 반사이익을 기대하는 시각도 있다. 반면 중국에 이미 판 장비를 정비하는 데도 허가가 필요해질 수 있어 ==국내 반도체 소재·부품·장비 기업==은 부담이 크다. 산업통상부는 22일 업계와 긴급 회의를 열고, 통제 품목이 정해지는 대로 영향을 분석하겠다고 밝혔다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "수출 통제",
+      "desc": "나라가 안보를 이유로 특정 물건이나 기술을 다른 나라에 팔지 못하게 막는 제도다. 미국은 ==첨단 AI 칩과 반도체 장비==가 중국의 군사·기술 발전에 쓰일 수 있다며 수출을 제한하고 있다. 파는 회사 입장에서는 큰 시장을 잃게 된다."
+    },
+    {
+      "term": "무역 휴전",
+      "desc": "서로 높은 관세를 매기며 싸우던 두 나라가 일정 기간 관세를 낮추고 추가 보복을 멈추기로 한 약속이다. 미·중은 관세를 크게 낮춘 상태를 ==2027년 7월까지 유지==하기로 했지만, 기한이 있는 약속이라 다시 협상이 필요하다."
+    },
+    {
+      "term": "희토류",
+      "desc": "스마트폰, 전기차 모터, 반도체 장비 등에 들어가는 17가지 특수 금속 원소다. ==전 세계 생산과 가공의 상당 부분을 중국이 쥐고 있어==, 중국이 수출을 막으면 다른 나라 제조업이 큰 타격을 받을 수 있다. 그래서 중국의 대표적인 보복 카드로 꼽힌다."
+    },
+    {
+      "term": "배당 기준일과 배당락",
+      "desc": "배당을 받을 사람을 정하는 날이 배당 기준일이고, 그 권리가 사라져 주가가 배당만큼 낮아져 보이는 날이 배당락일이다. 주식은 사고 이틀 뒤에 내 것이 되므로, 올해는 ==28일까지 사야 배당을 받고 29일이 배당락일==이다."
+    },
+    {
+      "term": "산타 랠리",
+      "desc": "연말 성탄절 전후부터 새해 초까지 주가가 오르는 경향을 부르는 말이다. 연말 보너스, 낙관적 분위기 등이 이유로 거론되지만 ==매년 반드시 나타나는 법칙은 아니다==. 올해 비트코인 반등이 이 말로 불리지만, 거래가 한산한 시기의 움직임이라 신중히 봐야 한다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "item": "오늘(27일) ==국내·미국 증시 주말 휴장=="
+    },
+    {
+      "item": "트럼프 대통령의 ==반도체 수출 통제 법안 실제 서명 여부==와 중국의 희토류 대응"
+    },
+    {
+      "time": "28일 09:00",
+      "item": "코스피 재개장, ==올해 배당을 받을 수 있는 마지막 매수일=="
+    },
+    {
+      "time": "29일",
+      "item": "==12월 결산법인 배당락일==: 지수 하락 폭과 외국인 반도체 매매 방향"
+    },
+    {
+      "time": "30일",
+      "item": "==국내 증시 올해 마지막 거래일(폐장일)==. 31일 휴장, 새해 첫 거래일은 1월 4일"
+    },
+    {
+      "time": "31일 04:00",
+      "item": "미국 ==12월 FOMC 회의록 공개==(현지 30일 오후 2시): 1월 추가 인상 단서"
+    },
+    {
+      "time": "31일",
+      "item": "한국 12월 소비자물가, 중국 12월 제조업 PMI 발표. 미국 증시는 1월 1일 휴장"
+    }
+  ],
+  "sources": [
+    {
+      "t": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation (Onmanorama/Reuters)",
+      "u": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
+    },
+    {
+      "t": "Trump Will Sign AI Chip Export Law as China Truce Extension Leaves Curbs Outside Deal (Tech Times)",
+      "u": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm"
+    },
+    {
+      "t": "Trump will sign sweeping export controls bill despite reservations (Yahoo/NBC News)",
+      "u": "https://www.yahoo.com/news/politics/articles/trump-sign-sweeping-export-controls-173830485.html"
+    },
+    {
+      "t": "US and China extend trade truce by 6 months (Al Jazeera)",
+      "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+      "t": "美 반도체 장비 통제 확대 추진…삼성·SK하이닉스 中 공장 예외 여지 (글로벌이코노믹)",
+      "u": "https://www.g-enews.com/article/World/2026/12/20261226171412953fbbec65dfb_1"
+    },
+    {
+      "t": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서 (뉴스핌)",
+      "u": "https://www.newspim.com/news/view/20261224001115"
+    },
+    {
+      "t": "美 반도체 수출통제 3법 통과…산업부, 삼성·SK등 업계와 긴급 대응 논의 (뉴스1)",
+      "u": "https://www.news1.kr/economy/trend/6395230"
+    },
+    {
+      "t": "코스피 5246에서 맞는 연말 3거래일…29일 배당락이 고비 (마켓잉크)",
+      "u": "https://www.market-ink.co.kr/news/articleView.html?idxno=17582"
+    },
+    {
+      "t": "기관 2.5조 매수에도 5300 앞에서 멈춘 코스피…28일 배당 막차 (서플)",
+      "u": "https://supple.kr/news/cmy18rs9p1rftz2y9qvmthndx"
+    },
+    {
+      "t": "US Stock Market on December 24, 2026 (When Do Markets Open)",
+      "u": "https://www.whendomarketsopen.com/market-history/2026-12-24/"
+    },
+    {
+      "t": "Selling AI Servers Beat Owning Nvidia in 2026 (24/7 Wall St.)",
+      "u": "https://247wallst.com/investing/2026/12/25/selling-ai-servers-beat-owning-nvidia-in-2026-hpe-dell-and-cisco-crushed-nvidia/"
+    },
+    {
+      "t": "Bitcoin Price Hits $50,000 on Christmas Day as Buyers Extend Santa Rally (Cointelegraph)",
+      "u": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+    },
+    {
+      "t": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally (BeInCrypto)",
+      "u": "https://beincrypto.com/bitcoin-price-santa-rally-50000/"
+    },
+    {
+      "t": "Bitcoin nears $50K as global tensions ease but Christmas rally faces risks (Cointelegraph)",
+      "u": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+    }
+  ]
+}
