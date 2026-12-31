@@ -1,0 +1,123 @@
+{
+  "date": "2027-01-01",
+  "weekday": "금",
+  "mood": "closed",
+  "closedNote": "신정 휴장 (미국 증시도 1월 1일 휴장)",
+  "headline": "새해 첫날, 간밤 미국 증시는 이란 공습 검토 보도로 ==유가가 7% 가까이 치솟고 국채금리가 5.2%대==로 오르며 ==4거래일 연속 하락(S&P500 -0.90%)==으로 2026년을 마감 — 연간 상승률은 6%대로 2022년 이후 가장 부진, 국내 증시는 오늘 휴장하고 ==1월 4일(월) 오전 10시==에 새해 첫 거래",
+  "us_market": "간밤(31일, 현지 시간) 미국 증시는 4거래일 연속 내리며 2026년을 마쳤습니다. ==다우 49,520.78(-0.88%), S&P500 7,265.61(-0.90%), 나스닥 24,493.17(-0.96%)==로 마감했고, S&P500의 11개 업종 중 에너지만 올랐습니다. 미국 정부가 이란에 대한 추가 공습을 검토 중이라는 보도가 나오자 유가와 금리가 함께 뛰면서 기술주와 항공주가 특히 약했습니다(엔비디아 -1.3%, 마이크로소프트 -1.1%, 제트블루 -13%). 반대로 ==1월 1일부터 정제 구리에 15% 관세==가 붙는다는 소식에 구리 값이 약 10% 급등해 구리 광산 기업 프리포트맥모란은 12% 넘게 올랐습니다. 1년 전체로 보면 ==S&P500 약 +6.1%, 다우 약 +3.0%==로 플러스였지만 2022년 이후 가장 낮은 상승률이고, 4분기에만 S&P500이 약 5% 빠졌습니다. 아시아에서는 일본과 한국이 연말 휴장했고, 홍콩 항셍지수는 마지막 날 소폭 올랐지만 연간으로는 약 11% 하락해 연 34% 오른 대만과 대조를 이뤘습니다.",
+  "kr_market": "오늘(1월 1일)은 ==신정으로 국내 증시가 휴장==합니다. 직전 거래일인 12월 30일 ==코스피는 1.16% 내린 5,177.80==, 코스닥은 2.27% 오른 779.11로 2026년을 마쳤습니다. 코스피는 1년 동안 약 22.9% 올랐지만 고점 대비로는 40%대 하락한 상태로 새해를 맞습니다. 간밤 미국에서 엔비디아·마이크론·AMD 등 반도체주가 1~3% 내렸고 금리·유가가 함께 뛰었기 때문에, ==1월 4일(월) 오전 10시 새해 첫 거래==에서는 삼성전자·SK하이닉스 등 반도체주와 항공·화학처럼 유가에 민감한 업종이 부담을 받을 수 있습니다. 반면 구리 가격 급등은 비철금속 관련주에 관심을 끌 수 있습니다. 오늘 발표될 12월 수출 실적(12월 1~20일 기준 수출 +83.5%, 반도체 +237%)이 새해 첫 거래의 분위기를 가를 변수입니다.",
+  "macro": "미국 10년물 국채금리는 하루 새 약 0.15%p 뛰어 ==연 5.2% 안팎(AP 집계 5.21%)==으로 10월 중순 이후 가장 높은 수준에서 한 해를 마쳤습니다. 2025년 말(약 4.2%)보다 1%p 가까이 오른 셈으로, 연준이 2027년에도 금리를 더 올릴 것이라는 예상이 굳어진 영향입니다. 국제유가는 이란 리스크로 ==브렌트유가 약 7% 급등해 배럴당 90달러 선==을 넘었고, WTI도 약 6% 올라 80달러 안팎에서 거래됐습니다(정확한 종가는 확인 불가). 금값은 약 1.5% 오른 온스당 3,586달러 안팎이었습니다. 원·달러 환율은 12월 30일 ==1,333.0원==으로 마감했고, 이후 시세는 확인하지 못했습니다. 유가와 미국 금리가 동시에 오르면 물가 걱정이 커지고 달러가 강해지기 쉬워, 새해 첫 거래에서 환율이 오를(원화 약세) 가능성도 지켜봐야 합니다.",
+  "top_news": [
+    {
+      "title": "미국 증시 ==4일 연속 하락으로 2026년 마감== — 연간 상승률 2022년 이후 최저",
+      "impact": "S&P500은 마지막 날 0.9% 내려 연간 상승률이 6%대로 줄었습니다. 연준의 추가 금리 인상 예고, AI 투자에 대한 의구심, 연말 유가 급등이 겹치면서 하반기 분위기가 크게 식었다는 뜻입니다. 기대했던 '산타 랠리'가 나타나지 않아, ==새해 초에도 고금리·고유가가 시장의 핵심 변수==가 될 전망입니다."
+    },
+    {
+      "title": "이란 추가 공습 검토 보도에 ==유가 7% 급등, 미 국채금리 5.2%대==",
+      "impact": "중동은 세계 원유의 핵심 생산지라 전쟁 위험이 커지면 유가가 바로 뜁니다. 유가가 오르면 물가가 다시 오를 수 있어 금리 인상 압력이 커지고, 이는 미래 이익을 중시하는 ==기술주와 연료비 부담이 큰 항공주에 악재==입니다. 실제 공습이 이뤄질지, 호르무즈 해협 주변 긴장이 어떻게 흘러갈지가 새해 첫 주의 관전 포인트입니다."
+    },
+    {
+      "title": "==대중국 AI 반도체 수출통제법 오늘(1월 1일) 시행== — 엔비디아 연간 약 28% 하락",
+      "impact": "미국 의회를 상·하원에서 반대 없이 통과한 이 법은 대통령이 서명도 거부권도 행사하지 않아 효력을 갖게 됐습니다. 블랙웰 같은 최고 성능 AI 칩은 중국 수출이 사실상 금지되고, H200 등은 의회 사전 통보 등 까다로운 조건을 거쳐야 합니다. 엔비디아는 이미 중국 매출을 실적 전망에서 빼 둔 상태라 당장 충격은 제한적이라는 시각도 있지만, ==중국의 맞대응(희토류 등)==과 한국 반도체 기업에 미칠 영향은 계속 지켜봐야 합니다."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "지정학적 리스크",
+      "desc": "전쟁·분쟁·외교 갈등처럼 나라 사이의 정치적 사건 때문에 생기는 위험입니다. 특히 ==중동에서 긴장이 높아지면 원유 공급 걱정으로 유가가 급등==하고, 투자자들이 위험한 주식을 팔고 금 같은 안전자산을 찾는 경향이 있습니다."
+    },
+    {
+      "term": "관세",
+      "desc": "외국에서 들어오는 물건에 매기는 세금입니다. 미국이 정제 구리에 15% 관세를 매기면 수입 구리 값이 비싸지므로, ==미국 안에서 구리를 생산하는 기업은 이득==을 보고 구리를 많이 쓰는 기업은 비용 부담이 커집니다."
+    },
+    {
+      "term": "미국 10년물 국채금리",
+      "desc": "미국 정부가 10년 동안 돈을 빌릴 때 내는 이자율로, 전 세계 금리의 기준 역할을 합니다. 이 금리가 오르면 은행 예금·채권이 주식보다 매력적으로 보이고 기업의 미래 이익 가치가 낮게 계산돼 ==특히 성장주(기술주) 주가에 부담==이 됩니다."
+    },
+    {
+      "term": "산타 랠리",
+      "desc": "크리스마스 전후부터 새해 첫 며칠까지 주가가 오르는 경우가 많다는 증시 속설입니다. 반드시 일어나는 법칙은 아니며, ==올해처럼 연말에 주가가 내리면 새해 분위기에 대한 걱정==이 커지기도 합니다."
+    },
+    {
+      "term": "수출입 동향",
+      "desc": "정부가 매달 1일쯤 발표하는 '지난달 우리나라가 얼마나 수출하고 수입했는지'에 대한 통계입니다. 한국은 수출 비중이 큰 나라라 ==반도체 수출이 잘 나오면 관련 주가에 긍정적==으로 작용하는 경우가 많습니다."
+    }
+  ],
+  "checkpoints": [
+    {
+      "item": "국내·미국 증시 모두 ==신정 휴장=="
+    },
+    {
+      "time": "09:00",
+      "item": "==12월 및 2026년 연간 수출입 동향== 발표(산업통상자원부, 관례상 1일 오전) — 반도체 수출 증가율 주목"
+    },
+    {
+      "item": "오늘부터 ==대중국 AI 반도체 수출통제법==과 미국 정제 구리 15% 관세 시행"
+    },
+    {
+      "item": "주말 동안 이란 관련 소식과 유가 움직임 — 새해 첫 거래에 영향"
+    },
+    {
+      "time": "10:00",
+      "item": "1월 4일(월): ==국내 증시 2027년 첫 거래==(개장식으로 1시간 늦게 시작), 같은 날 밤 미국 증시도 새해 첫 거래"
+    }
+  ],
+  "sources": [
+    {
+      "t": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street (The Motley Fool)",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    },
+    {
+      "t": "뉴욕증시, 4일 연속 내림세로 2026년 마감…연간 성적 2022년 이후 가장 부진 (뉴스핌)",
+      "u": "https://www.newspim.com/news/view/20270101000045"
+    },
+    {
+      "t": "THE CLOSING BELL: Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 (WPTF/AP)",
+      "u": "https://www.wptf.com/2026/12/31/20344/"
+    },
+    {
+      "t": "Wall Street ends 2026 uneasy (AJU Press)",
+      "u": "https://www.ajupress.com/view/20270101062320966"
+    },
+    {
+      "t": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note (Invezz)",
+      "u": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+    },
+    {
+      "t": "S&P 500 Slides 1% as Copper Soars, Oil Jumps: Stock Market Today (Benzinga)",
+      "u": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
+    },
+    {
+      "t": "Stock Market Today Live, December 31, 2026 (StockTitan)",
+      "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "t": "10-year Treasury yield rises to 5.05%, on course for first year-end above 5% since 2001 (StockAnalysis)",
+      "u": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/"
+    },
+    {
+      "t": "Trump will let Nvidia Blackwell China chip ban become law (Tech Times)",
+      "u": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm"
+    },
+    {
+      "t": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs to Watch Jan. 1 (24/7 Wall St.)",
+      "u": "https://247wallst.com/investing/2026/12/29/nvidia-already-took-a-4-5-billion-hit-from-china-restrictions-anyone-investing-in-the-stock-needs-to-watch-jan-1/"
+    },
+    {
+      "t": "[마감시황] 코스피, 5100선에서 한 해 마무리…삼전·닉스 2%대 하락 (블록미디어)",
+      "u": "https://www.blockmedia.co.kr/archives/1185166"
+    },
+    {
+      "t": "12월 1~20일 수출 83.5% 늘어난 789억달러 '역대 최대'…반도체 237% 급증 (뉴스핌)",
+      "u": "https://www.newspim.com/news/view/20261221000148"
+    },
+    {
+      "t": "Hang Seng Index closes out year on positive note (RTHK)",
+      "u": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm"
+    },
+    {
+      "t": "Asian markets stumble at year-end as Fed rate fears weigh (Malay Mail)",
+      "u": "https://www.malaymail.com/news/money/2026/12/31/asian-markets-stumble-at-year-end-as-fed-rate-fears-weigh/249093"
+    }
+  ]
+}
